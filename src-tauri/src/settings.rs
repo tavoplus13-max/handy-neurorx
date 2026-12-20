@@ -465,7 +465,7 @@ pub struct AppSettings {
     pub debug_mode: bool,
     #[serde(default = "default_log_level")]
     pub log_level: LogLevel,
-    #[serde(default)]
+    #[serde(default = "default_neurorx_custom_words")]
     pub custom_words: Vec<String>,
     #[serde(default)]
     pub model_unload_timeout: ModelUnloadTimeout,
@@ -605,7 +605,8 @@ fn default_autostart_enabled() -> bool {
 }
 
 fn default_update_checks_enabled() -> bool {
-    true
+    // Handy NeuroRX: the upstream updater would replace this build with plain Handy.
+    false
 }
 
 fn default_show_whats_new_on_update() -> bool {
@@ -616,8 +617,67 @@ fn default_whats_new_last_seen_version() -> String {
     env!("CARGO_PKG_VERSION").to_string()
 }
 
+/// Handy NeuroRX: neuroradiology terms preloaded as custom words on first run.
+/// Users edit the list in Settings; stored settings are never overwritten.
+fn default_neurorx_custom_words() -> Vec<String> {
+    vec![
+        "neurorradiología".to_string(),
+        "resonancia magnética".to_string(),
+        "FLAIR".to_string(),
+        "T2*".to_string(),
+        "SWI".to_string(),
+        "DWI".to_string(),
+        "ADC".to_string(),
+        "difusión".to_string(),
+        "perfusión".to_string(),
+        "espectroscopía".to_string(),
+        "leucoaraiosis".to_string(),
+        "Fazekas".to_string(),
+        "ASPECTS".to_string(),
+        "microangiopatía".to_string(),
+        "gliosis".to_string(),
+        "encefalomalacia".to_string(),
+        "hiperintensidad".to_string(),
+        "hipointensidad".to_string(),
+        "realce".to_string(),
+        "gadolinio".to_string(),
+        "sustancia blanca".to_string(),
+        "periventricular".to_string(),
+        "yuxtacortical".to_string(),
+        "infratentorial".to_string(),
+        "ganglios basales".to_string(),
+        "cuerpo calloso".to_string(),
+        "hipocampo".to_string(),
+        "esclerosis mesial".to_string(),
+        "cisura de Silvio".to_string(),
+        "ventrículos laterales".to_string(),
+        "glioblastoma".to_string(),
+        "oligodendroglioma".to_string(),
+        "meningioma".to_string(),
+        "schwannoma".to_string(),
+        "metástasis".to_string(),
+        "esclerosis múltiple".to_string(),
+        "desmielinizante".to_string(),
+        "hematoma subdural".to_string(),
+        "hemorragia subaracnoidea".to_string(),
+        "microhemorragias".to_string(),
+        "siderosis superficial".to_string(),
+        "aneurisma".to_string(),
+        "malformación arteriovenosa".to_string(),
+        "Chiari".to_string(),
+        "discopatía".to_string(),
+        "protrusión discal".to_string(),
+        "extrusión".to_string(),
+        "Modic".to_string(),
+        "estenosis foraminal".to_string(),
+        "mielopatía".to_string(),
+        "siringomielia".to_string(),
+    ]
+}
+
 fn default_selected_language() -> String {
-    "auto".to_string()
+    // Handy NeuroRX: reports are dictated in Spanish.
+    "es".to_string()
 }
 
 fn default_overlay_position() -> OverlayPosition {
@@ -1030,11 +1090,11 @@ pub fn get_default_settings() -> AppSettings {
         clamshell_microphone: None,
         selected_output_device: None,
         translate_to_english: false,
-        selected_language: "auto".to_string(),
+        selected_language: default_selected_language(),
         overlay_position: default_overlay_position(),
         debug_mode: false,
         log_level: default_log_level(),
-        custom_words: Vec::new(),
+        custom_words: default_neurorx_custom_words(),
         model_unload_timeout: ModelUnloadTimeout::default(),
         word_correction_threshold: default_word_correction_threshold(),
         history_limit: default_history_limit(),

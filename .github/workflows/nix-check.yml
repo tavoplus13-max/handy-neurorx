@@ -7,18 +7,9 @@
 # Build artifacts are pushed to Cachix so Nix users can skip local compilation.
 
 name: "nix build check"
+# Handy NeuroRX: manual only.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "flake.nix"
-      - "flake.lock"
-      - ".nix/**"
-      - "bun.lock"
-      - "src-tauri/**"
-      - "src/**"
-      - ".github/workflows/**"
   pull_request:
     paths:
       - "flake.nix"

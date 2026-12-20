@@ -1,3 +1,5 @@
+> **Handy NeuroRX**: versión adaptada para dictado de neurorradiología en Mac y Windows. Las guías en español están en [docs/neurorx](docs/neurorx/00-LEEME.md).
+
 # Handy
 
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/WVBeWsNXK4)

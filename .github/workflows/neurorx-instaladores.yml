@@ -1,0 +1,33 @@
+name: "NeuroRX - Instaladores Mac y Windows"
+
+# Builds unsigned Handy NeuroRX installers for macOS (Apple Silicon and Intel)
+# and Windows. Run it from the Actions tab ("Run workflow"); the .dmg and
+# .exe/.msi files appear as downloadable artifacts at the bottom of the run.
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: "macos-26" # Mac con chip Apple (M1, M2, M3, M4...)
+            args: "--target aarch64-apple-darwin"
+            target: "aarch64-apple-darwin"
+          - platform: "macos-latest" # Mac con procesador Intel
+            args: "--target x86_64-apple-darwin"
+            target: "x86_64-apple-darwin"
+          - platform: "windows-latest" # Windows 10/11 (PC normal)
+            args: ""
+            target: "x86_64-pc-windows-msvc"
+    uses: ./.github/workflows/build.yml
+    with:
+      platform: ${{ matrix.platform }}
+      target: ${{ matrix.target }}
+      build-args: ${{ matrix.args }}
+      sign-binaries: false
+      asset-prefix: "handy-neurorx"
+      upload-artifacts: true
