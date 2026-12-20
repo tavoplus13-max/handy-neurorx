@@ -17,10 +17,12 @@ Notas para retomar el trabajo en una sesión nueva de Claude Code.
 - Workflow manual `.github/workflows/neurorx-instaladores.yml`: instaladores sin firmar para Mac (Apple e Intel) y Windows. `build.yml` ajustado para no exportar variables de firma de Apple vacías.
 - Guías en `docs/neurorx/`.
 
+- Probado en MacBook Pro M1 el 2026-12-20: instala, abre y dicta bien con el modelo Cohere Transcribe 2.
+
 ## Pendiente
 
 - Probar en Mac M1 y en Windows (instalación, permisos, precisión con los perfiles).
 - Comprobar el modo de transcripción en tiempo real (streaming) de Handy y si escribe directo en el campo de texto.
-- Comandos de voz "pausar micrófono" / "activar micrófono", botón grande de micrófono.
+- Modo manos libres (`src-tauri/src/hands_free.rs`, setting `hands_free_mode`): programado, sin probar en hardware real. Botón grande de micrófono pendiente.
 - Icono de bandeja/barra de menú con el diseño NeuroRX.
 - Corrección posterior con el diccionario completo.

@@ -1,5 +1,5 @@
 use crate::audio_toolkit::{
-    audio::{AudioFrameCallback, LevelCallback},
+    audio::{AudioFrameCallback, LevelCallback, UtteranceCallback},
     vad::{
         frames_for_duration_ms, EarshotVad, SmoothedVad, VAD_OFFLINE_HANGOVER_MS, VAD_ONSET_MS,
         VAD_PREFILL_MS, VAD_STREAMING_HANGOVER_MS,
@@ -591,6 +591,9 @@ pub struct AudioRecordingManager {
     /// VAD-passed frames for live streaming, via a shared `StreamRouter`
     /// (captured directly, not via Tauri state — see its docs).
     on_audio: AudioFrameCallback,
+    /// Handy NeuroRX hands-free mode: set while it runs, so its capture is
+    /// cut into utterances.
+    on_utterance: Arc<Mutex<Option<UtteranceCallback>>>,
     is_open: Arc<Mutex<bool>>,
     is_recording: Arc<Mutex<bool>>,
     mute_state: Arc<Mutex<MuteState>>,
@@ -648,6 +651,7 @@ impl AudioRecordingManager {
             airpods_mode: Arc::new(AtomicBool::new(settings.airpods_mode)),
             on_levels,
             on_audio,
+            on_utterance: Arc::new(Mutex::new(None)),
             is_open: Arc::new(Mutex::new(false)),
             is_recording: Arc::new(Mutex::new(false)),
             mute_state: Arc::new(Mutex::new(MuteState::default())),
@@ -1136,6 +1140,12 @@ impl AudioRecordingManager {
         );
     }
 
+    /// Handy NeuroRX: route the next recording's utterances to `callback`
+    /// (hands-free mode), or back to a single whole-recording buffer (`None`).
+    pub fn set_utterance_callback(&self, callback: Option<UtteranceCallback>) {
+        *self.on_utterance.lock().unwrap() = callback;
+    }
+
     pub fn try_start_recording(
         &self,
         binding_id: &str,
@@ -1170,7 +1180,8 @@ impl AudioRecordingManager {
                 Arc::clone(&self.on_levels),
                 Arc::clone(&self.on_audio),
                 ready_tx,
-            );
+            )
+            .with_utterance_callback(self.on_utterance.lock().unwrap().clone());
 
             let recorder = self.recorder.lock().unwrap();
             let Some(microphone) = recorder.as_ref() else {

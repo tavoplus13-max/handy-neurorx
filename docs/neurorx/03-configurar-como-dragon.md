@@ -29,7 +29,18 @@ Abre la ventana de Handy NeuroRX (clic al icono).
 - **Mostrar icono de bandeja**: déjalo activo. Queda en la barra de menú (Mac) o junto al reloj (Windows) y de ahí abres la configuración o cambias de modelo.
 - **Método de pegado**: si en el RIS web el texto no aparece, prueba otra opción de portapapeles.
 
-## 3. Un pedal o un botón físico
+## 3. Modo manos libres (comandos de voz)
+
+En **General > Modo manos libres**. Con el modo encendido:
+
+- Di **"abrir micrófono"** (o "activar micrófono"). Suena el aviso de inicio y aparece el indicador.
+- Dicta normalmente. Cada vez que haces una pausa de casi un segundo, el texto de esa frase se escribe donde está el cursor.
+- Di **"cerrar micrófono"** (o "pausar micrófono") al final de una frase o sola. Esa frase no se escribe y deja de escribir.
+- El atajo de teclado también abre y cierra el micrófono en este modo.
+
+Con el micrófono "cerrado" Handy sigue oyendo, solo para reconocer "abrir micrófono", y no escribe nada. Para evitar que se active por una conversación, solo reacciona si la frase se dice sola o casi sola. En Mac verás el punto naranja de micrófono encendido mientras el modo esté activo. Para apagarlo del todo, desactiva el interruptor.
+
+## 4. Un pedal o un botón físico
 
 Cualquier pedal USB o botón programable (Stream Deck, mouse con botones extra) sirve si lo configuras para enviar la misma tecla de tu atajo. Es lo más parecido a un micrófono de dictado tipo SpeechMike.
 
@@ -40,7 +51,7 @@ También puedes encender y apagar la grabación con un comando:
 
 Eso permite asignarlo a botones de programas que ejecutan comandos.
 
-## 4. Cuidados
+## 5. Cuidados
 
 - Revisa siempre el texto antes de firmar.
 - Todo el dictado se procesa en tu equipo. Si activas el **Post procesamiento** con un proveedor en internet, el texto sí sale de tu equipo: no lo uses con datos de pacientes salvo que sea un modelo local.

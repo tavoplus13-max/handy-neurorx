@@ -643,6 +643,10 @@
           "traditionalTw": "Tradicional (Taiwán)",
           "traditionalHk": "Tradicional (Hong Kong)"
         }
+      },
+      "handsFreeMode": {
+        "label": "Modo manos libres",
+        "description": "Deja el micrófono escuchando. Di \"abrir micrófono\" para empezar a dictar y \"cerrar micrófono\" para parar. El texto aparece después de cada pausa. El atajo también abre y cierra el micrófono."
       }
     },
     "postProcessing": {

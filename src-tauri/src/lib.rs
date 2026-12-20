@@ -10,6 +10,7 @@ pub mod cli;
 mod clipboard;
 mod commands;
 pub mod engine_supervisor;
+mod hands_free;
 mod helpers;
 mod input;
 mod language_detection;
@@ -738,6 +739,7 @@ pub fn run(cli_args: CliArgs) {
             shortcut::change_mute_while_recording_setting,
             shortcut::change_append_trailing_space_setting,
             shortcut::change_lazy_stream_close_setting,
+            commands::audio::change_hands_free_mode_setting,
             shortcut::change_vad_enabled_setting,
             shortcut::change_long_form_chunking_setting,
             shortcut::change_vad_backend_setting,
@@ -1105,6 +1107,12 @@ pub fn run(cli_args: CliArgs) {
             app.manage(TranscriptionCoordinator::new(app_handle.clone()));
 
             initialize_core_logic(&app_handle);
+
+            // Handy NeuroRX: resume hands-free mode if it was left on.
+            if settings.hands_free_mode {
+                let hands_free_app = app_handle.clone();
+                std::thread::spawn(move || crate::hands_free::apply_setting(&hands_free_app));
+            }
 
             // Secure Input monitor (macOS): detects stuck secure input that
             // silently blocks keyed shortcuts, warns the user, and activates

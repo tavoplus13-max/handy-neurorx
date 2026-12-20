@@ -17,6 +17,9 @@ pub enum VadPolicy {
     Offline,
     /// VAD profile with a longer post-speech tail for streaming-capable models.
     Streaming,
+    /// Handy NeuroRX hands-free mode: a long-lived capture cut into utterances
+    /// at each pause, with a tail long enough not to split a sentence.
+    HandsFree,
 }
 
 /// A single VAD engine plus the two hangover-tail lengths its smoothing wrapper
@@ -56,6 +59,10 @@ impl CaptureVad {
     fn hangover_for(&self, policy: VadPolicy) -> usize {
         match policy {
             VadPolicy::Streaming => self.streaming_hangover_frames,
+            VadPolicy::HandsFree => crate::audio_toolkit::vad::frames_for_duration_ms(
+                crate::audio_toolkit::vad::VAD_HANDS_FREE_HANGOVER_MS,
+                self.frame_samples(),
+            ),
             VadPolicy::Offline | VadPolicy::Disabled => self.offline_hangover_frames,
         }
     }
@@ -66,6 +73,9 @@ pub type LevelCallback = Arc<dyn Fn(Vec<f32>) + Send + Sync + 'static>;
 /// Receives each 16 kHz mono frame that passes the recording's VAD policy, in
 /// order. Used to feed live streaming transcription as audio arrives.
 pub type AudioFrameCallback = Arc<dyn Fn(&[f32]) + Send + Sync + 'static>;
+/// Receives each finished utterance (speech up to the next pause) of a
+/// hands-free capture. With one set, the sink keeps no whole-recording buffer.
+pub type UtteranceCallback = Arc<dyn Fn(Vec<f32>) + Send + Sync + 'static>;
 
 /// What a finished recording hands back.
 pub struct CapturedAudio {
@@ -92,6 +102,8 @@ pub struct CaptureSink {
     ready: Option<mpsc::Sender<()>>,
     samples: Vec<f32>,
     heard_sound: bool,
+    on_utterance: Option<UtteranceCallback>,
+    utterance: Vec<f32>,
 }
 
 /// Spectrum window at 16 kHz: 32 ms, near the overlay's ~30 Hz refresh.
@@ -128,7 +140,16 @@ impl CaptureSink {
             ready: Some(ready),
             samples: Vec::new(),
             heard_sound: false,
+            on_utterance: None,
+            utterance: Vec::new(),
         }
+    }
+
+    /// Hand each utterance to `callback` as the VAD closes it, instead of
+    /// keeping the whole recording.
+    pub fn with_utterance_callback(mut self, callback: Option<UtteranceCallback>) -> Self {
+        self.on_utterance = callback;
+        self
     }
 
     /// The detector, from a sink that never recorded (its start failed).
@@ -197,8 +218,20 @@ impl Sink for CaptureSink {
             .push_frame(chunk.samples)
             .unwrap_or(VadFrame::Speech(chunk.samples))
         {
-            VadFrame::Speech(frame) => Self::emit(&mut self.samples, &self.on_audio, frame),
-            VadFrame::Noise => {}
+            VadFrame::Speech(frame) => {
+                if self.on_utterance.is_some() {
+                    self.utterance.extend_from_slice(frame);
+                } else {
+                    Self::emit(&mut self.samples, &self.on_audio, frame)
+                }
+            }
+            VadFrame::Noise => {
+                if let Some(on_utterance) = &self.on_utterance {
+                    if !self.utterance.is_empty() {
+                        on_utterance(std::mem::take(&mut self.utterance));
+                    }
+                }
+            }
         }
     }
 }

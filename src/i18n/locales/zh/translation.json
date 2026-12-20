@@ -643,6 +643,10 @@
           "traditionalTw": "繁体（台湾）",
           "traditionalHk": "繁体（香港）"
         }
+      },
+      "handsFreeMode": {
+        "label": "Hands-free mode",
+        "description": "Keeps listening. Say \"abrir micrófono\" to start dictating and \"cerrar micrófono\" to stop. Text appears after each pause. The shortcut also opens and closes the microphone."
       }
     },
     "postProcessing": {

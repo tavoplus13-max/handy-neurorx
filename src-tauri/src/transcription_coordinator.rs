@@ -696,6 +696,14 @@ impl TranscriptionCoordinator {
         hold_threshold: Duration,
         external: bool,
     ) {
+        // Handy NeuroRX: in hands-free mode the dictation shortcut opens and
+        // closes the microphone instead of starting a session.
+        if is_transcribe_binding(binding_id) && crate::hands_free::is_running() {
+            if is_pressed {
+                crate::hands_free::toggle_from_shortcut();
+            }
+            return;
+        }
         if self
             .tx
             .send(Command::Input(InputEvent {

@@ -167,6 +167,19 @@ pub fn open_microphone_privacy_settings() -> Result<(), String> {
     }
 }
 
+/// Handy NeuroRX: turn hands-free mode on or off. Opening or closing the
+/// microphone can block, so it runs off the webview thread.
+#[tauri::command]
+#[specta::specta]
+pub async fn change_hands_free_mode_setting(app: AppHandle, enabled: bool) -> Result<(), String> {
+    let mut settings = get_settings(&app);
+    settings.hands_free_mode = enabled;
+    write_settings(&app, settings);
+    tokio::task::spawn_blocking(move || crate::hands_free::apply_setting(&app))
+        .await
+        .map_err(|e| format!("hands-free task join failed: {}", e))
+}
+
 #[tauri::command]
 #[specta::specta]
 pub async fn update_microphone_mode(app: AppHandle, always_on: bool) -> Result<(), String> {
