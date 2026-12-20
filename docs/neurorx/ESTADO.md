@@ -26,3 +26,8 @@ Notas para retomar el trabajo en una sesión nueva de Claude Code.
 - Modo manos libres (`src-tauri/src/hands_free.rs`, setting `hands_free_mode`): programado, sin probar en hardware real. Botón grande de micrófono pendiente.
 - Icono de bandeja/barra de menú con el diseño NeuroRX.
 - Corrección posterior con el diccionario completo.
+
+## Actualización 2026-12-20 (tarde)
+- Instaladores con manos libres + clic en icono + menú "Vocabulario...": run 50597547863 (Mac M1 = aarch64, Windows = x86_64-pc-windows-msvc).
+- Comprobado: Cohere Transcribe 2 NO usa vocabulario en transcribe-cpp. Recomendar Whisper Large v3 Turbo (o Parakeet TDT v3) + perfil de estudio.
+- Pendiente: icono verde/rojo, importar informes tipo Dragon, diccionario médico para el corrector de macOS (~/Library/Spelling/LocalDictionary).
