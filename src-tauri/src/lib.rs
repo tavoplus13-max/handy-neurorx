@@ -278,13 +278,38 @@ fn initialize_core_logic(app_handle: &AppHandle) {
                     }
                 );
                 if opens_window {
-                    show_main_window(tray.app_handle());
+                    // Handy NeuroRX: in hands-free mode a click opens/closes the mic.
+                    if crate::hands_free::is_running() {
+                        if matches!(event, TrayIconEvent::Click { .. }) {
+                            crate::hands_free::toggle_from_shortcut();
+                        }
+                    } else {
+                        show_main_window(tray.app_handle());
+                    }
                 }
             });
     }
     #[cfg(not(target_os = "windows"))]
     {
-        tray_builder = tray_builder.show_menu_on_left_click(true);
+        // Handy NeuroRX: in hands-free mode, left click opens/closes the mic
+        // and the menu moves to right click (see hands_free::set_left_click).
+        tray_builder = tray_builder
+            .show_menu_on_left_click(!crate::hands_free::is_running())
+            .on_tray_icon_event(|_tray, event| {
+                use tauri::tray::{MouseButton, MouseButtonState, TrayIconEvent};
+                if crate::hands_free::is_running()
+                    && matches!(
+                        event,
+                        TrayIconEvent::Click {
+                            button: MouseButton::Left,
+                            button_state: MouseButtonState::Up,
+                            ..
+                        }
+                    )
+                {
+                    crate::hands_free::toggle_from_shortcut();
+                }
+            });
     }
 
     let tray = tray_builder

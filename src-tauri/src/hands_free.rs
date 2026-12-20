@@ -74,6 +74,24 @@ pub fn is_running() -> bool {
     RUNNING.load(Ordering::SeqCst)
 }
 
+/// Whether the hands-free microphone is open (dictating).
+pub fn mic_is_open() -> bool {
+    is_running() && MIC_OPEN.load(Ordering::SeqCst)
+}
+
+/// On macOS a left click on the menu-bar icon opens/closes the microphone
+/// while hands-free mode runs; the menu stays on right click.
+fn set_left_click(app: &AppHandle, toggles_mic: bool) {
+    #[cfg(not(target_os = "windows"))]
+    if let Some(tray) = app.tray_by_id("handy") {
+        if let Err(e) = tray.set_show_menu_on_left_click(!toggles_mic) {
+            warn!("Hands-free: could not change the menu-bar click: {e}");
+        }
+    }
+    #[cfg(target_os = "windows")]
+    let _ = (app, toggles_mic);
+}
+
 /// Start or stop hands-free mode to match the setting.
 pub fn apply_setting(app: &AppHandle) {
     if get_settings(app).hands_free_mode {
@@ -113,6 +131,7 @@ pub fn start(app: &AppHandle) {
 
     MIC_OPEN.store(false, Ordering::SeqCst);
     RUNNING.store(true, Ordering::SeqCst);
+    set_left_click(app, true);
     let worker_app = app.clone();
     std::thread::Builder::new()
         .name("hands-free".into())
@@ -130,8 +149,14 @@ pub fn stop(app: &AppHandle) {
     let Some(mut st) = guard.take() else {
         return;
     };
+    let was_open = MIC_OPEN.load(Ordering::SeqCst);
     RUNNING.store(false, Ordering::SeqCst);
     MIC_OPEN.store(false, Ordering::SeqCst);
+    set_left_click(app, false);
+    if was_open {
+        crate::utils::hide_recording_overlay(app);
+    }
+    crate::tray::refresh_tray_icon(app);
     let rm = app.state::<Arc<AudioRecordingManager>>();
     rm.set_utterance_callback(None);
     let generation = rm.cancel_generation();
@@ -170,6 +195,7 @@ fn set_mic_open(app: &AppHandle, open: bool) {
     } else {
         crate::utils::hide_recording_overlay(app);
     }
+    crate::tray::refresh_tray_icon(app);
 }
 
 fn worker(app: AppHandle, tm: Arc<TranscriptionManager>, rx: mpsc::Receiver<Vec<f32>>) {

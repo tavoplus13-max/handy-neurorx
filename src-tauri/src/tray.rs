@@ -382,7 +382,16 @@ fn compute_desired(app: &AppHandle, icon_state: TrayIconState) -> TrayDesired {
     };
 
     TrayDesired {
-        icon_path: get_icon_path(theme, icon_state, badge),
+        // Handy NeuroRX: an open hands-free microphone shows as recording.
+        icon_path: get_icon_path(
+            theme,
+            if icon_state == TrayIconState::Idle && crate::hands_free::mic_is_open() {
+                TrayIconState::Recording
+            } else {
+                icon_state
+            },
+            badge,
+        ),
         menu: MenuInputs {
             busy: icon_state.is_busy(),
             models_locked,

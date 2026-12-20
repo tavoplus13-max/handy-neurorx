@@ -37,6 +37,7 @@ En **General > Modo manos libres**. Con el modo encendido:
 - Dicta normalmente. Cada vez que haces una pausa de casi un segundo, el texto de esa frase se escribe donde está el cursor.
 - Di **"cerrar micrófono"** (o "pausar micrófono") al final de una frase o sola. Esa frase no se escribe y deja de escribir.
 - El atajo de teclado también abre y cierra el micrófono en este modo.
+- **Botón en la barra de arriba del Mac** (donde están la batería y el Wi-Fi): un clic al icono de Handy NeuroRX abre o cierra el micrófono. El icono cambia cuando el micrófono está abierto. El menú del icono queda en el clic derecho (o Control + clic). En Windows, el mismo clic en el icono junto al reloj.
 
 Con el micrófono "cerrado" Handy sigue oyendo, solo para reconocer "abrir micrófono", y no escribe nada. Para evitar que se active por una conversación, solo reacciona si la frase se dice sola o casi sola. En Mac verás el punto naranja de micrófono encendido mientras el modo esté activo. Para apagarlo del todo, desactiva el interruptor.
 
