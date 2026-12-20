@@ -590,7 +590,23 @@
         "placeholder": "शब्द जोड़ें",
         "add": "जोड़ें",
         "remove": "{{word}} हटाएं",
-        "duplicate": "\"{{word}}\" पहले से मौजूद है"
+        "duplicate": "\"{{word}}\" पहले से मौजूद है",
+        "profile": {
+          "title": "Study profile",
+          "description": "Loads a set of neuroradiology terms for the type of study. It replaces the current list.",
+          "placeholder": "Choose a profile",
+          "options": {
+            "cerebro": "Brain",
+            "ictus-vascular": "Stroke and vascular",
+            "tumores": "Tumors",
+            "desmielinizante-infeccion": "Demyelinating and infection",
+            "demencia-epilepsia": "Dementia and epilepsy",
+            "cabeza-cuello": "Head and neck",
+            "oido-temporal": "Ear and temporal bone",
+            "orbita-senos-base": "Orbit, sinuses and skull base",
+            "columna": "Spine"
+          }
+        }
       },
       "voiceActivityDetection": {
         "title": "वॉइस एक्टिविटी डिटेक्शन",

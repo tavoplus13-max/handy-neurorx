@@ -1,0 +1,163 @@
+# Patología vascular e ictus
+ictus
+ictus isquémico
+infarto cerebral
+infarto agudo
+infarto hiperagudo
+infarto subagudo
+infarto crónico
+infarto lacunar
+laguna
+infarto territorial
+infarto de territorio frontera
+infarto de zona limítrofe
+infarto watershed
+infarto cortical
+infarto embólico
+infarto talámico
+infarto del tronco
+infarto cerebeloso
+infarto venoso
+transformación hemorrágica
+transformación hemorrágica petequial
+infarto hemorrágico
+oclusión de gran vaso
+LVO
+oclusión en tándem
+signo de la cerebral media hiperdensa
+signo del punto
+signo de la arteria hiperdensa
+pérdida de la diferenciación corticosubcortical
+borramiento de surcos
+signo de la cinta insular
+hipodensidad del núcleo lenticular
+edema citotóxico
+edema vasogénico
+colaterales leptomeníngeas
+circulación colateral
+mismatch difusión-FLAIR
+trombectomía mecánica
+trombólisis
+recanalización
+TICI
+mTICI
+eTICI
+ataque isquémico transitorio
+AIT
+estenosis carotídea
+ateromatosis
+placa ateromatosa
+placa calcificada
+placa ulcerada
+placa blanda
+hemorragia intraplaca
+NASCET
+ECST
+oclusión carotídea
+pseudooclusión
+disección arterial
+disección carotídea
+disección vertebral
+hematoma intramural
+signo de la media luna
+pseudoaneurisma
+seudoaneurisma
+dolicoectasia
+fibrodisplasia muscular
+displasia fibromuscular
+vasculitis
+angeítis primaria del SNC
+síndrome de vasoconstricción cerebral reversible
+SVCR
+síndrome de encefalopatía posterior reversible
+PRES
+moyamoya
+enfermedad de moyamoya
+signo de la hiedra
+ivy sign
+red de moyamoya
+enfermedad de pequeño vaso
+microangiopatía
+leucoaraiosis
+hiperintensidades de sustancia blanca
+lesiones de sustancia blanca de origen vascular presumible
+microhemorragias
+microsangrados
+angiopatía amiloide
+angiopatía amiloide cerebral
+siderosis superficial cortical
+siderosis superficial
+CADASIL
+CARASIL
+hemorragia intracerebral
+hemorragia intraparenquimatosa
+hematoma intraparenquimatoso
+hematoma lobar
+hematoma ganglionar
+hematoma hipertensivo
+spot sign
+signo de la mancha
+signo del remolino
+swirl sign
+signo del agujero negro
+signo de la isla
+nivel líquido-líquido
+expansión del hematoma
+hemorragia intraventricular
+hemorragia subaracnoidea
+HSA
+HSA perimesencefálica
+HSA de convexidad
+aneurisma
+aneurisma sacular
+aneurisma fusiforme
+aneurisma micótico
+aneurisma disecante
+aneurisma gigante
+cuello aneurismático
+domo aneurismático
+cociente domo-cuello
+aneurisma de la comunicante anterior
+aneurisma de la comunicante posterior
+aneurisma de la bifurcación de la cerebral media
+aneurisma del tope de la basilar
+aneurisma paraclinoideo
+aneurisma oftálmico
+infundíbulo
+dilatación infundibular
+clipaje
+embolización
+coils
+stent
+diversor de flujo
+vasoespasmo
+malformación arteriovenosa
+MAV
+nido
+nidus
+arteria nutricia
+vena de drenaje
+drenaje venoso profundo
+drenaje venoso superficial
+fístula arteriovenosa dural
+fístula dural
+fístula carótido-cavernosa
+reflujo venoso cortical
+angioma cavernoso
+cavernoma
+malformación cavernosa
+anomalía venosa del desarrollo
+angioma venoso
+DVA
+cabeza de medusa
+telangiectasia capilar
+trombosis venosa cerebral
+trombosis de senos venosos
+trombosis del seno sagital superior
+signo del delta vacío
+signo de la cuerda
+signo del delta denso
+infarto venoso hemorrágico
+asimetría de senos transversos
+seno transverso hipoplásico
+granulación aracnoidea gigante

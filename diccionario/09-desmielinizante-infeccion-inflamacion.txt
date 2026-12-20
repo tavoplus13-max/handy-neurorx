@@ -1,0 +1,110 @@
+# Enfermedad desmielinizante, inflamatoria e infecciosa
+esclerosis múltiple
+EM
+esclerosis múltiple remitente recurrente
+esclerosis múltiple secundaria progresiva
+esclerosis múltiple primaria progresiva
+síndrome clínico aislado
+síndrome radiológico aislado
+criterios de McDonald 2017
+diseminación en espacio
+diseminación en tiempo
+lesión periventricular
+lesión yuxtacortical
+lesión cortical
+lesión infratentorial
+lesión medular
+dedos de Dawson
+signo de la vena central
+CVS
+lesión con borde paramagnético
+PRL
+lesión activa
+lesión con realce
+realce en anillo abierto
+agujeros negros
+atrofia cerebral
+lesión tumefactiva
+lesión seudotumoral
+enfermedad de Baló
+esclerosis concéntrica de Baló
+enfermedad de Marburg
+neuromielitis óptica
+trastorno del espectro de neuromielitis óptica
+NMOSD
+anticuerpos anti-acuaporina 4
+AQP4
+MOGAD
+anticuerpos anti-MOG
+mielitis longitudinalmente extensa
+neuritis óptica
+encefalomielitis aguda diseminada
+EMAD
+ADEM
+leucoencefalopatía multifocal progresiva
+LMP
+virus JC
+síndrome inflamatorio de reconstitución inmune
+IRIS
+encefalitis
+encefalitis herpética
+encefalitis límbica
+encefalitis autoinmune
+anti-NMDA
+anti-LGI1
+anti-GABA-B
+encefalitis paraneoplásica
+romboencefalitis
+listeria
+meningitis
+meningitis bacteriana
+meningitis tuberculosa
+meningitis carcinomatosa
+paquimeningitis
+paquimeningitis hipertrófica
+leptomeningitis
+realce leptomeníngeo
+realce paquimeníngeo
+realce dural difuso
+ventriculitis
+ependimitis
+empiema subdural
+empiema epidural
+absceso cerebral
+cerebritis
+cápsula del absceso
+signo de la doble capa
+restricción central
+tuberculoma
+neurocisticercosis
+cisticerco
+escólex
+quiste con escólex
+fase vesicular
+fase coloidal
+fase nodular granular
+fase calcificada
+toxoplasmosis
+signo de la diana excéntrica
+criptococosis
+pseudoquistes gelatinosos
+aspergilosis
+mucormicosis
+nocardia
+neurosífilis
+encefalopatía por VIH
+enfermedad de Creutzfeldt-Jakob
+signo del pulvinar
+signo del palo de hockey
+ribete cortical
+cortical ribboning
+neurosarcoidosis
+sarcoidosis
+enfermedad relacionada con IgG4
+síndrome de Susac
+lupus neuropsiquiátrico
+neuro-Behçet
+síndrome de Sjögren
+vasculitis del SNC
+CLIPPERS
+encefalitis de Rasmussen

@@ -16,12 +16,15 @@ A diferencia de Dragon, el texto no sale palabra por palabra mientras hablas: sa
 Abre la ventana de Handy NeuroRX (clic al icono).
 
 **General**
+
 - **Atajos de Handy**: elige una tecla que no uses para otra cosa. En Mac funciona bien `Opción + Espacio`; en Windows, `Ctrl + Espacio` o una tecla de función como `F9`.
 - **Modo de activación: Alternar**. Tocas una vez para empezar y otra para detener, como el botón del micrófono de Dragon. Si prefieres mantener la tecla apretada mientras hablas, elige **Mantener**. **Automático** hace las dos cosas.
 - **Idioma: Español** (ya viene así).
 
 **Avanzado**
-- **Palabras personalizadas**: ya trae la lista de neurorradiología. Agrega lo que más se equivoque contigo: nombres de secuencias, escalas, epónimos, abreviaturas de tu servicio. Mejor de 30 a 80 términos bien escogidos que cientos.
+
+- **Perfil de estudio**: elige el perfil según lo que vayas a leer (cerebro, ictus, tumores, cabeza y cuello, oído, órbita y senos, columna...). Carga los términos difíciles de ese tipo de estudio en "Palabras personalizadas". Cámbialo cuando cambies de tipo de estudio, como cambiarías de plantilla.
+- **Palabras personalizadas**: ahí puedes agregar o quitar términos a mano. No pases de unos 40: Whisper solo lee el final de la lista y descarta el resto sin avisar. Más detalles en el [diccionario](../../diccionario/LEEME.md).
 - **Iniciar al arranque**: actívalo si quieres que esté listo apenas prendes la computadora, como Dragon.
 - **Mostrar icono de bandeja**: déjalo activo. Queda en la barra de menú (Mac) o junto al reloj (Windows) y de ahí abres la configuración o cambias de modelo.
 - **Método de pegado**: si en el RIS web el texto no aparece, prueba otra opción de portapapeles.

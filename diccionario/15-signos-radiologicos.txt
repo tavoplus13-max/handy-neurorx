@@ -1,0 +1,59 @@
+# Signos radiológicos (neuro y cabeza y cuello)
+signo de la cola dural
+signo de la hendidura de LCR
+signo de la sustancia blanca atrapada
+signo de la garra
+signo del menisco
+signo de la diana
+signo de la diana excéntrica
+signo del anillo incompleto
+signo del anillo abierto
+signo del punto
+signo de la mancha
+signo del remolino
+signo de la isla
+signo del agujero negro
+signo del delta vacío
+signo del delta denso
+signo de la cuerda
+signo de la cerebral media hiperdensa
+signo de la cinta insular
+signo de la arteria hiperdensa
+signo de la vena central
+signo del borde paramagnético
+signo del dedo de Dawson
+signo del colibrí
+signo del pingüino
+signo de Mickey Mouse
+signo de la cruz
+signo del bollo caliente
+signo de la cola de golondrina
+signo del ojo de tigre
+signo de la cara del panda gigante
+signo del pulvinar
+signo del palo de hockey
+signo de la hiedra
+signo del cerebelo blanco
+signo del monte Fuji
+signo de la gota de lágrima
+signo de la lira
+signo del sombrero mexicano
+signo del muñeco de nieve
+signo de la pompa de jabón
+signo de la doble capa
+signo del doble anillo
+signo del collar de perlas
+signo de la sal y pimienta
+signo transmanto
+signo de la V invertida
+signo de la mariposa
+signo del ojo de búho
+signo de la hoja de trébol
+signo del vidrio esmerilado
+signo del T2-FLAIR mismatch
+signo del ribete motor
+patrón en panal
+patrón en mosaico
+patrón cerebriforme
+patrón en empalizada
+patrón en sal y pimienta

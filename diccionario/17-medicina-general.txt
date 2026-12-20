@@ -1,0 +1,216 @@
+# Medicina general: antecedentes, síntomas, enfermedades y fármacos frecuentes en la historia clínica
+antecedentes personales
+antecedentes familiares
+antecedentes quirúrgicos
+motivo de consulta
+enfermedad actual
+paciente de
+años de edad
+sexo masculino
+sexo femenino
+hipertensión arterial
+HTA
+diabetes mellitus
+diabetes mellitus tipo 2
+DM2
+dislipidemia
+hipercolesterolemia
+obesidad
+tabaquismo
+alcoholismo
+consumo de sustancias
+cardiopatía isquémica
+infarto agudo de miocardio
+insuficiencia cardíaca
+fibrilación auricular
+FA
+arritmia
+valvulopatía
+prótesis valvular
+marcapasos
+desfibrilador implantable
+foramen oval permeable
+endocarditis
+enfermedad renal crónica
+insuficiencia renal
+diálisis
+hemodiálisis
+creatinina
+tasa de filtración glomerular
+EPOC
+asma
+apnea obstructiva del sueño
+SAOS
+neumonía
+tuberculosis
+COVID-19
+VIH
+hepatitis B
+hepatitis C
+cirrosis hepática
+hipotiroidismo
+hipertiroidismo
+anemia
+trombocitopenia
+coagulopatía
+anticoagulación
+trombosis venosa profunda
+tromboembolismo pulmonar
+lupus eritematoso sistémico
+artritis reumatoide
+vasculitis sistémica
+cáncer de mama
+cáncer de pulmón
+cáncer de próstata
+cáncer colorrectal
+cáncer de tiroides
+melanoma
+leucemia
+linfoma
+mieloma múltiple
+quimioterapia
+radioterapia
+radiocirugía
+inmunoterapia
+inmunosupresión
+trasplante
+embarazo
+puerperio
+cefalea
+cefalea de reciente inicio
+cefalea en trueno
+migraña
+migraña con aura
+mareo
+vértigo
+síncope
+convulsión
+crisis convulsiva
+crisis epiléptica
+estatus epiléptico
+pérdida de conciencia
+alteración del estado de conciencia
+somnolencia
+confusión
+desorientación
+deterioro cognitivo
+pérdida de memoria
+trastorno de conducta
+alteración del lenguaje
+afasia
+disartria
+disfagia
+disfonía
+hemiparesia
+hemiparesia derecha
+hemiparesia izquierda
+hemiplejía
+paraparesia
+cuadriparesia
+monoparesia
+parestesias
+hipoestesia
+debilidad muscular
+ataxia
+inestabilidad de la marcha
+trastorno de la marcha
+temblor
+parkinsonismo
+diplopía
+visión borrosa
+amaurosis fugax
+pérdida visual
+hemianopsia
+ptosis palpebral
+anisocoria
+parálisis facial periférica
+parálisis facial central
+hipoacusia
+acúfenos
+otalgia
+otorrea
+rinorrea
+epistaxis
+obstrucción nasal
+anosmia
+odinofagia
+masa cervical
+tumoración cervical
+adenopatía palpable
+fiebre
+pérdida de peso
+cervicalgia
+dorsalgia
+lumbalgia
+lumbociática
+ciática
+radiculopatía
+cervicobraquialgia
+claudicación neurógena
+incontinencia urinaria
+retención urinaria
+síndrome de cauda equina
+traumatismo
+caída
+accidente de tránsito
+accidente de moto
+agresión
+herida por arma de fuego
+politraumatismo
+ácido acetilsalicílico
+aspirina
+clopidogrel
+warfarina
+acenocumarol
+apixabán
+rivaroxabán
+dabigatrán
+edoxabán
+heparina
+enoxaparina
+alteplasa
+tenecteplasa
+metformina
+insulina
+losartán
+enalapril
+amlodipino
+atorvastatina
+rosuvastatina
+levotiroxina
+omeprazol
+dexametasona
+metilprednisolona
+prednisona
+levetiracetam
+valproato
+fenitoína
+carbamazepina
+lamotrigina
+natalizumab
+ocrelizumab
+rituximab
+fingolimod
+interferón beta
+temozolomida
+bevacizumab
+gabapentina
+pregabalina
+tramadol
+paracetamol
+ibuprofeno
+anestesia general
+sedación
+claustrofobia
+alergia al contraste
+alergia al yodo
+reacción adversa al contraste
+premedicación
+función renal
+dispositivo compatible con resonancia
+dispositivo condicional para resonancia
+implante metálico
+clip de aneurisma
+neuroestimulador
+estimulación cerebral profunda
+bomba de insulina

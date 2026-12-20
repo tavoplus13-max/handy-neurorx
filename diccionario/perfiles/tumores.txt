@@ -1,0 +1,39 @@
+# Perfil: tumores del SNC
+glioblastoma
+oligodendroglioma
+IDH mutado
+IDH nativo
+codeleción 1p/19q
+MGMT
+H3 K27M
+T2-FLAIR mismatch
+RANO
+pseudoprogresión
+radionecrosis
+rCBV
+DSC
+DCE
+Ktrans
+espectroscopía
+colina
+N-acetilaspartato
+mioinositol
+lactato
+2-hidroxiglutarato
+meningioma
+cola dural
+schwannoma vestibular
+hemangioblastoma
+ependimoma
+meduloblastoma
+craneofaringioma
+macroadenoma
+PitNET
+Knosp
+germinoma
+pineocitoma
+linfoma primario
+carcinomatosis leptomeníngea
+cordoma
+epidermoide
+dermoide

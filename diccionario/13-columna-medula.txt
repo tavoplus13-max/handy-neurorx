@@ -1,0 +1,243 @@
+# Columna vertebral y médula espinal
+columna cervical
+columna dorsal
+columna torácica
+columna lumbar
+columna lumbosacra
+sacro
+cóccix
+charnela craneocervical
+unión craneocervical
+charnela cervicodorsal
+charnela toracolumbar
+charnela lumbosacra
+atlas
+axis
+odontoides
+apófisis odontoides
+os odontoideum
+ligamento transverso
+ligamento alar
+intervalo atlantodental
+cuerpo vertebral
+platillo vertebral
+platillo superior
+platillo inferior
+pedículo
+lámina
+apófisis espinosa
+apófisis transversa
+apófisis articular
+faceta articular
+articulación interapofisaria
+articulación facetaria
+articulación uncovertebral
+pars interarticularis
+disco intervertebral
+núcleo pulposo
+anillo fibroso
+ligamento longitudinal anterior
+ligamento longitudinal posterior
+ligamento amarillo
+ligamento interespinoso
+ligamento supraespinoso
+canal raquídeo
+canal medular
+receso lateral
+foramen
+foramen neural
+agujero de conjunción
+foramen intervertebral
+saco dural
+saco tecal
+espacio epidural
+grasa epidural
+médula espinal
+cordón medular
+cono medular
+cono medular en posición normal
+filum terminale
+cola de caballo
+raíces nerviosas
+raíz descendente
+raíz emergente
+ganglio de la raíz dorsal
+canal ependimario
+sustancia gris medular
+cordones posteriores
+espondilosis
+espondiloartrosis
+discopatía degenerativa
+deshidratación discal
+disminución de altura discal
+fenómeno de vacío discal
+fisura anular
+rotura del anillo fibroso
+zona de alta intensidad
+abombamiento discal
+protrusión discal
+protrusión discal central
+protrusión foraminal
+protrusión extraforaminal
+protrusión posterolateral
+protrusión paracentral
+hernia discal
+extrusión discal
+extrusión migrada
+secuestro discal
+fragmento libre
+osteofito
+complejo disco-osteofitario
+uncoartrosis
+artrosis facetaria
+hipertrofia facetaria
+hipertrofia del ligamento amarillo
+quiste sinovial
+quiste facetario
+lipomatosis epidural
+estenosis del canal
+estenosis de canal raquídeo
+estenosis central
+estenosis foraminal
+estenosis del receso lateral
+canal estrecho
+compresión radicular
+contacto radicular
+compromiso radicular
+compresión medular
+mielopatía
+mielopatía compresiva
+mielomalacia
+hiperintensidad medular
+siringomielia
+siringohidromielia
+hidromielia
+cambios de Modic
+Modic tipo 1
+Modic tipo 2
+Modic tipo 3
+nódulo de Schmorl
+espondilolisis
+espondilolistesis
+anterolistesis
+retrolistesis
+pseudoespondilolistesis
+espondilolistesis ístmica
+espondilolistesis degenerativa
+escoliosis
+cifosis
+lordosis
+rectificación de la lordosis
+inversión de la lordosis
+hiperlordosis
+alineación conservada
+alineación sagital
+vértebra de transición
+sacralización
+lumbarización
+vértebra en mariposa
+hemivértebra
+bloque vertebral
+síndrome de Klippel-Feil
+platibasia
+impresión basilar
+invaginación basilar
+médula anclada
+lipomielomeningocele
+mielomeningocele
+espina bífida
+espina bífida oculta
+diastematomielia
+quiste de Tarlov
+quiste perineural
+quiste aracnoideo espinal
+fractura vertebral
+fractura por compresión
+fractura por acuñamiento
+fractura por estallido
+fractura de Chance
+fractura osteoporótica
+fractura patológica
+hundimiento vertebral
+pérdida de altura del cuerpo vertebral
+retropulsión
+signo de la hendidura
+fractura de Jefferson
+fractura del ahorcado
+fractura de odontoides
+fractura de odontoides tipo II
+luxación facetaria
+facetas encaramadas
+contusión medular
+hematoma epidural espinal
+lesión ligamentaria
+espondilodiscitis
+discitis
+osteomielitis vertebral
+mal de Pott
+espondilitis tuberculosa
+absceso epidural
+absceso paravertebral
+absceso del psoas
+espondilitis anquilosante
+sindesmofitos
+columna en caña de bambú
+hiperostosis esquelética idiopática difusa
+DISH
+osificación del ligamento longitudinal posterior
+OLLP
+artritis reumatoide
+pannus
+subluxación atlantoaxoidea
+hemangioma vertebral
+hemangioma vertebral agresivo
+metástasis vertebrales
+infiltración medular ósea
+mieloma múltiple
+plasmocitoma
+cordoma sacro
+tumor de células gigantes
+quiste óseo aneurismático
+osteoma osteoide
+osteoblastoma
+ependimoma medular
+astrocitoma medular
+hemangioblastoma medular
+meningioma espinal
+schwannoma espinal
+tumor en reloj de arena
+neurofibroma espinal
+lesión intramedular
+lesión intradural extramedular
+lesión extradural
+signo del menisco
+mielitis transversa
+mielitis
+degeneración combinada subaguda
+déficit de vitamina B12
+signo de la V invertida
+infarto medular
+fístula arteriovenosa dural espinal
+vasos perimedulares
+aracnoiditis
+síndrome de cirugía fallida de espalda
+fibrosis epidural
+cambios posquirúrgicos
+laminectomía
+hemilaminectomía
+discectomía
+artrodesis
+fijación transpedicular
+tornillos transpediculares
+caja intersomática
+espaciador intersomático
+artroplastia discal
+corpectomía
+cementoplastia
+vertebroplastia
+cifoplastia
+pseudoartrosis
+aflojamiento del material
+halo radiolúcido
+segmento adyacente
+enfermedad del segmento adyacente

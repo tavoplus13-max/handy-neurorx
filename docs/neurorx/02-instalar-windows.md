@@ -24,6 +24,7 @@ En computadoras del hospital o de la empresa, el área de sistemas puede tener b
 ## 4. Elegir el modelo de voz
 
 Al abrirlo por primera vez te pide descargar un modelo:
+
 - Con tarjeta de video dedicada (NVIDIA o AMD): **Whisper Turbo** o **Whisper Large**.
 - Sin tarjeta de video o en laptop sencilla: **Parakeet V3** (rápido en procesador) o **Whisper Small**.
 

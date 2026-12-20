@@ -1,0 +1,178 @@
+# Base de cráneo, pares craneales, órbita y hueso temporal
+calota
+bóveda craneal
+díploe
+sutura coronal
+sutura sagital
+sutura lambdoidea
+sutura escamosa
+sutura metópica
+fontanela anterior
+hueso frontal
+hueso parietal
+hueso occipital
+hueso temporal
+hueso esfenoides
+hueso etmoides
+escama occipital
+cóndilos occipitales
+clivus
+basiocciput
+basiesfenoides
+agujero magno
+foramen magnum
+agujero yugular
+pars nervosa
+pars vascularis
+canal del hipogloso
+agujero oval
+agujero redondo
+agujero espinoso
+agujero rasgado
+foramen lacerum
+conducto vidiano
+canal pterigoideo
+fisura orbitaria superior
+fisura orbitaria inferior
+canal óptico
+apófisis clinoides anterior
+apófisis clinoides posterior
+dorso selar
+planum esfenoidal
+tubérculo selar
+lámina cribosa
+crista galli
+fosa craneal anterior
+fosa craneal media
+fosa craneal posterior
+fosa pterigopalatina
+fosa infratemporal
+apófisis pterigoides
+ápex petroso
+punta del peñasco
+peñasco
+porción petrosa
+porción mastoidea
+celdillas mastoideas
+antro mastoideo
+aditus ad antrum
+tegmen tympani
+tegmen mastoideo
+conducto auditivo externo
+CAE
+membrana timpánica
+caja timpánica
+oído medio
+epitímpano
+ático
+mesotímpano
+hipotímpano
+espacio de Prussak
+receso facial
+seno timpánico
+cadena osicular
+martillo
+yunque
+estribo
+articulación incudomaleolar
+platina del estribo
+ventana oval
+ventana redonda
+oído interno
+laberinto óseo
+laberinto membranoso
+cóclea
+modiolo
+vueltas cocleares
+vestíbulo
+utrículo
+sáculo
+conductos semicirculares
+conducto semicircular superior
+conducto semicircular lateral
+conducto semicircular posterior
+acueducto vestibular
+saco endolinfático
+acueducto coclear
+conducto auditivo interno
+CAI
+fondo del conducto auditivo interno
+cresta falciforme
+barra de Bill
+canal del nervio facial
+segmento laberíntico
+ganglio geniculado
+segmento timpánico
+segundo codo del facial
+segmento mastoideo
+agujero estilomastoideo
+nervio olfatorio
+bulbos olfatorios
+surco olfatorio
+nervio óptico
+vaina del nervio óptico
+nervio oculomotor
+motor ocular común
+nervio troclear
+patético
+nervio trigémino
+ganglio de Gasser
+ganglio trigeminal
+rama oftálmica
+V1
+rama maxilar
+V2
+rama mandibular
+V3
+nervio alveolar inferior
+nervio lingual
+nervio auriculotemporal
+nervio infraorbitario
+nervio abducens
+motor ocular externo
+canal de Dorello
+nervio facial
+nervio intermedio
+nervio vestibulococlear
+nervio coclear
+nervio vestibular superior
+nervio vestibular inferior
+nervio glosofaríngeo
+nervio vago
+nervio laríngeo recurrente
+nervio accesorio
+espinal accesorio
+nervio hipogloso
+pares craneales
+segmento cisternal
+zona de entrada de la raíz
+REZ
+contacto neurovascular
+conflicto neurovascular
+órbita
+cono muscular
+espacio intraconal
+espacio extraconal
+músculo recto superior
+músculo recto inferior
+músculo recto medial
+músculo recto lateral
+músculo oblicuo superior
+músculo oblicuo inferior
+elevador del párpado superior
+globo ocular
+cristalino
+humor vítreo
+retina
+coroides
+esclera
+cámara anterior
+espacio preseptal
+septum orbitario
+glándula lagrimal
+saco lagrimal
+conducto nasolagrimal
+grasa orbitaria
+lámina papirácea
+vértice orbitario
+ápex orbitario

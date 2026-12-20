@@ -1,0 +1,147 @@
+# Neurodegenerativa, demencia, epilepsia, metabólica, tóxica y pediátrica
+atrofia cortical
+atrofia corticosubcortical
+atrofia hipocampal
+atrofia temporal mesial
+atrofia del precúneo
+atrofia frontotemporal
+atrofia en filo de cuchillo
+atrofia del mesencéfalo
+signo del colibrí
+signo del pingüino
+signo de la flor de la mañana
+signo de Mickey Mouse
+signo de la cruz
+signo del bollo caliente
+hot cross bun
+atrofia multisistémica
+AMS-P
+AMS-C
+parálisis supranuclear progresiva
+PSP
+degeneración corticobasal
+enfermedad de Alzheimer
+deterioro cognitivo leve
+demencia frontotemporal
+variante conductual
+afasia primaria progresiva
+demencia semántica
+demencia con cuerpos de Lewy
+demencia vascular
+enfermedad de Parkinson
+signo de la cola de golondrina
+swallow tail sign
+pérdida del nigrosoma 1
+enfermedad de Huntington
+atrofia del caudado
+hidrocefalia normotensiva
+hidrocefalia a presión normal
+índice de Evans
+ángulo calloso
+DESH
+desproporción del espacio subaracnoideo
+surcos de alta convexidad estrechos
+cisuras de Silvio dilatadas
+hidrocefalia comunicante
+hidrocefalia no comunicante
+derivación ventriculoperitoneal
+válvula de derivación
+ventriculostomía
+esclerosis lateral amiotrófica
+ELA
+hiperintensidad del tracto corticoespinal
+signo del ribete motor
+epilepsia
+esclerosis temporal mesial
+esclerosis hipocampal
+displasia cortical focal
+displasia cortical tipo II
+signo transmanto
+heterotopia
+heterotopia nodular periventricular
+heterotopia en banda
+lisencefalia
+paquigiria
+polimicrogiria
+esquisencefalia
+hemimegalencefalia
+cambios periictales
+estado epiléptico
+encefalopatía hipóxico-isquémica
+encefalopatía hipertensiva
+encefalopatía de Wernicke
+encefalopatía hepática
+hiperintensidad palidal en T1
+mielinólisis osmótica
+mielinólisis central pontina
+síndrome de desmielinización osmótica
+enfermedad de Marchiafava-Bignami
+intoxicación por monóxido de carbono
+intoxicación por metanol
+leucoencefalopatía tóxica
+leucoencefalopatía por metotrexato
+leucoencefalopatía posradioterapia
+lesión citotóxica del cuerpo calloso
+CLOCC
+enfermedad de Wilson
+signo de la cara del panda gigante
+neurodegeneración por acumulación de hierro
+signo del ojo de tigre
+hipoglucemia
+hiperglucemia no cetósica
+corea hiperglucémica
+calcificación de ganglios basales
+enfermedad de Fahr
+leucodistrofia
+leucodistrofia metacromática
+adrenoleucodistrofia
+enfermedad de Krabbe
+enfermedad de Canavan
+enfermedad de Alexander
+enfermedad de Pelizaeus-Merzbacher
+leucoencefalopatía con sustancia blanca evanescente
+enfermedad mitocondrial
+MELAS
+síndrome de Leigh
+mielinización
+mielinización terminal
+zonas terminales de mielinización
+prematuridad
+leucomalacia periventricular
+hemorragia de la matriz germinal
+hemorragia intraventricular del prematuro
+clasificación de Papile
+malformación de Chiari
+Chiari tipo I
+Chiari tipo II
+descenso amigdalar
+malformación de Dandy-Walker
+hipoplasia del vermis
+quiste de la bolsa de Blake
+megacisterna magna
+agenesia del cuerpo calloso
+disgenesia del cuerpo calloso
+haces de Probst
+holoprosencefalia
+displasia septoóptica
+encefalocele
+meningocele
+craneosinostosis
+plagiocefalia
+escafocefalia
+macrocefalia
+microcefalia
+facomatosis
+neurofibromatosis tipo 1
+NF1
+neurofibromatosis tipo 2
+NF2
+esclerosis tuberosa
+túberes corticales
+nódulos subependimarios
+síndrome de Sturge-Weber
+angiomatosis leptomeníngea
+enfermedad de von Hippel-Lindau
+síndrome de Cowden
+abuso infantil
+traumatismo craneal no accidental

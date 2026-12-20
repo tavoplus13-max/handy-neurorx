@@ -590,7 +590,23 @@
         "placeholder": "Adicionar uma palavra",
         "add": "Adicionar",
         "remove": "Remover {{word}}",
-        "duplicate": "\"{{word}}\" já existe"
+        "duplicate": "\"{{word}}\" já existe",
+        "profile": {
+          "title": "Study profile",
+          "description": "Loads a set of neuroradiology terms for the type of study. It replaces the current list.",
+          "placeholder": "Choose a profile",
+          "options": {
+            "cerebro": "Brain",
+            "ictus-vascular": "Stroke and vascular",
+            "tumores": "Tumors",
+            "desmielinizante-infeccion": "Demyelinating and infection",
+            "demencia-epilepsia": "Dementia and epilepsy",
+            "cabeza-cuello": "Head and neck",
+            "oido-temporal": "Ear and temporal bone",
+            "orbita-senos-base": "Orbit, sinuses and skull base",
+            "columna": "Spine"
+          }
+        }
       },
       "voiceActivityDetection": {
         "title": "Detecção de atividade de voz",

@@ -1,0 +1,171 @@
+# Secuencias y técnicas de resonancia magnética
+T1
+T2
+T2*
+FLAIR
+FLAIR 3D
+FLAIR poscontraste
+doble inversión-recuperación
+DIR
+PSIR
+STIR
+Dixon
+saturación grasa
+eco de gradiente
+eco de espín
+turbo espín eco
+TSE
+FSE
+HASTE
+SSFSE
+PROPELLER
+BLADE
+MPRAGE
+MP2RAGE
+BRAVO
+SPGR
+FSPGR
+VIBE
+LAVA
+SPACE
+CUBE
+VISTA
+CISS
+FIESTA
+FIESTA-C
+DRIVE
+balanced SSFP
+3D T2 de alta resolución
+difusión
+DWI
+ADC
+mapa ADC
+valor b
+b1000
+b2000
+restricción a la difusión
+T2 shine-through
+difusión no EPI
+difusión non-EPI
+RESOLVE
+readout segmentado
+tensor de difusión
+DTI
+tractografía
+anisotropía fraccional
+FA
+difusividad media
+kurtosis
+DKI
+IVIM
+NODDI
+susceptibilidad magnética
+SWI
+SWAN
+mapa de fase
+QSM
+mapa de susceptibilidad cuantitativa
+artefacto de blooming
+perfusión
+DSC
+contraste dinámico de susceptibilidad
+DCE
+contraste dinámico T1
+Ktrans
+Ve
+ASL
+marcaje arterial de espines
+pCASL
+rCBV
+rCBF
+MTT
+tiempo de tránsito medio
+curva de intensidad-tiempo
+porcentaje de recuperación de la señal
+fuga de contraste
+espectroscopía
+espectroscopía de vóxel único
+espectroscopía multivóxel
+CSI
+TE corto
+TE largo
+TE intermedio
+N-acetilaspartato
+NAA
+colina
+creatina
+mioinositol
+lactato
+lípidos
+glutamato
+glutamina
+Glx
+2-hidroxiglutarato
+alanina
+acetato
+succinato
+aminoácidos
+taurina
+cociente colina/NAA
+cociente colina/creatina
+doblete de lactato invertido
+resonancia funcional
+RMf
+BOLD
+paradigma motor
+paradigma de lenguaje
+lateralización del lenguaje
+estado de reposo
+angiorresonancia
+angio-RM
+TOF
+tiempo de vuelo
+contraste de fase
+PC-MRA
+angio-RM con contraste
+CE-MRA
+angio-RM dinámica
+4D
+TWIST
+TRICKS
+TRAKS
+venorresonancia
+venografía por RM
+pared vascular
+vessel wall
+black blood
+sangre negra
+DANTE
+SPACE de pared vascular
+cine de flujo de LCR
+estudio de flujo de LCR
+contraste de fase de flujo
+APT
+CEST
+transferencia de magnetización
+MTR
+mielorresonancia
+cisternografía por RM
+gadolinio
+gadolinio macrocíclico
+gadobutrol
+gadoterato
+ácido gadotérico
+gadopiclenol
+dosis simple
+dosis doble
+realce tardío
+retardo de 10 minutos
+anulación del LCR
+artefacto de flujo
+artefacto de susceptibilidad
+artefacto de movimiento
+artefacto de pulsación
+artefacto de truncamiento
+artefacto de desplazamiento químico
+3 Tesla
+1,5 Tesla
+7 Tesla
+bobina de cabeza
+bobina de cuello
+bobina de superficie

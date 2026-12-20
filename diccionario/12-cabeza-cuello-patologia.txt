@@ -1,0 +1,233 @@
+# Patología de cabeza y cuello (oído, órbita, senos, cuello, tiroides, glándulas)
+carcinoma epidermoide
+carcinoma escamocelular
+carcinoma de células escamosas
+carcinoma de nasofaringe
+carcinoma de orofaringe
+VPH positivo
+p16 positivo
+carcinoma de cavidad oral
+carcinoma de lengua
+carcinoma de laringe
+carcinoma glótico
+carcinoma supraglótico
+carcinoma subglótico
+carcinoma de hipofaringe
+carcinoma de seno piriforme
+invasión del cartílago tiroides
+extensión extranodal
+extensión extracapsular
+invasión perineural
+diseminación perineural
+profundidad de invasión
+DOI
+adenopatía
+adenopatías cervicales
+adenopatía necrótica
+adenopatía quística
+conglomerado adenopático
+ganglio centinela
+primario desconocido
+linfoma de cabeza y cuello
+linfoma de anillo de Waldeyer
+melanoma mucoso
+estesioneuroblastoma
+neuroblastoma olfatorio
+carcinoma nasosinusal indiferenciado
+carcinoma adenoide quístico
+carcinoma mucoepidermoide
+adenocarcinoma
+papiloma invertido
+signo del patrón cerebriforme
+angiofibroma juvenil nasofaríngeo
+paraganglioma
+paraganglioma carotídeo
+tumor del glomus carotídeo
+glomus yugular
+glomus timpánico
+glomus vagal
+signo de la lira
+patrón en sal y pimienta
+schwannoma vagal
+schwannoma simpático
+tumor de glándula parótida
+adenoma pleomorfo
+tumor mixto
+tumor de Warthin
+cistoadenolinfoma
+carcinoma ex adenoma pleomorfo
+sialoadenitis
+sialolitiasis
+cálculo submandibular
+ránula
+ránula zambullidora
+parotiditis
+lesiones linfoepiteliales benignas
+quiste del conducto tirogloso
+quiste branquial
+quiste de la segunda hendidura branquial
+linfangioma
+malformación linfática
+malformación venosa
+flebolitos
+hemangioma
+hemangioma infantil
+laringocele
+quiste dermoide
+absceso periamigdalino
+flemón
+absceso retrofaríngeo
+absceso parafaríngeo
+angina de Ludwig
+celulitis cervical
+fascitis necrosante
+tromboflebitis yugular
+síndrome de Lemierre
+tiroides
+bocio
+bocio multinodular
+bocio endotorácico
+nódulo tiroideo
+TI-RADS
+ACR TI-RADS
+tiroiditis
+tiroiditis de Hashimoto
+enfermedad de Graves
+carcinoma papilar de tiroides
+carcinoma folicular
+carcinoma medular
+carcinoma anaplásico
+adenoma paratiroideo
+hiperparatiroidismo
+sinusitis
+rinosinusitis aguda
+rinosinusitis crónica
+engrosamiento mucoso
+nivel hidroaéreo
+pólipos nasales
+poliposis nasosinusal
+pólipo antrocoanal
+mucocele
+piocele
+sinusitis fúngica
+sinusitis fúngica alérgica
+bola fúngica
+micetoma
+sinusitis fúngica invasiva
+síndrome del seno silente
+desviación septal
+hipertrofia de cornetes
+hipertrofia adenoidea
+atresia de coanas
+otitis media
+otitis media aguda
+otitis media crónica
+mastoiditis
+mastoiditis coalescente
+absceso de Bezold
+petrositis
+apicitis petrosa
+síndrome de Gradenigo
+otitis externa maligna
+otitis externa necrosante
+colesteatoma
+colesteatoma adquirido
+colesteatoma congénito
+colesteatoma de la pars flácida
+colesteatoma de la pars tensa
+erosión del scutum
+erosión osicular
+fístula laberíntica
+granuloma de colesterol
+tejido de granulación
+timpanosclerosis
+otosclerosis
+otosclerosis fenestral
+otosclerosis coclear
+otoespongiosis
+signo del doble anillo
+dehiscencia del conducto semicircular superior
+dehiscencia del tegmen
+síndrome del acueducto vestibular dilatado
+malformación de Mondini
+partición incompleta
+aplasia coclear
+aplasia de Michel
+cavidad común
+hipoplasia del nervio coclear
+laberintitis
+laberintitis osificante
+hidrops endolinfático
+enfermedad de Ménière
+parálisis facial
+parálisis de Bell
+síndrome de Ramsay Hunt
+neuralgia del trigémino
+espasmo hemifacial
+hipoacusia neurosensorial
+hipoacusia conductiva
+acúfenos
+tinnitus pulsátil
+vértigo
+implante coclear
+estapedectomía
+prótesis osicular
+mastoidectomía
+cavidad de mastoidectomía
+órbita
+celulitis orbitaria
+celulitis preseptal
+absceso subperióstico
+dacrioadenitis
+dacriocistitis
+pseudotumor orbitario
+enfermedad inflamatoria orbitaria idiopática
+orbitopatía tiroidea
+oftalmopatía de Graves
+engrosamiento de vientres musculares
+proptosis
+exoftalmos
+enoftalmos
+hemangioma cavernoso orbitario
+malformación venosa orbitaria
+várice orbitaria
+linfoma orbitario
+melanoma uveal
+retinoblastoma
+glioma del nervio óptico
+neuritis óptica
+papiledema
+aplanamiento de la esclera posterior
+silla turca vacía
+silla turca parcialmente vacía
+hipertensión intracraneal idiopática
+pseudotumor cerebri
+estenosis de senos transversos
+hipotensión intracraneal
+hipotensión intracraneal espontánea
+descenso cerebral
+congestión venosa
+colección subdural
+fístula de LCR espinal
+cefalocele
+encefalocele temporal
+ATM
+disfunción temporomandibular
+desplazamiento discal anterior
+desplazamiento discal con reducción
+desplazamiento discal sin reducción
+artrosis temporomandibular
+osteonecrosis maxilar
+osteorradionecrosis
+osteomielitis mandibular
+quiste radicular
+quiste dentígero
+queratoquiste
+tumor odontogénico queratoquístico
+ameloblastoma
+displasia fibrosa
+patrón en vidrio esmerilado
+enfermedad de Paget
+signo de la distensión venosa
+distancia mamilopontina
+ángulo pontomesencefálico

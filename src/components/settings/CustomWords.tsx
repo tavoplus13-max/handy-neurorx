@@ -6,6 +6,8 @@ import { isComposingKeyEvent } from "../../lib/utils/keyboard";
 import { Input } from "../ui/Input";
 import { Button } from "../ui/Button";
 import { SettingContainer } from "../ui/SettingContainer";
+import { Dropdown } from "../ui/Dropdown";
+import { NEURORX_PROFILES } from "@/lib/neurorxProfiles";
 
 interface CustomWordsProps {
   descriptionMode?: "inline" | "tooltip";
@@ -39,6 +41,20 @@ export const CustomWords: React.FC<CustomWordsProps> = React.memo(
         updateSetting("custom_words", [...customWords, normalizedWord]);
         setNewWord("");
       }
+    };
+
+    // Handy NeuroRX: a profile replaces the whole list, so the Whisper prompt
+    // stays within its 224-token limit.
+    const activeProfile =
+      NEURORX_PROFILES.find(
+        (profile) =>
+          profile.words.length === customWords.length &&
+          profile.words.every((word, i) => word === customWords[i]),
+      )?.id ?? null;
+
+    const handleSelectProfile = (profileId: string) => {
+      const profile = NEURORX_PROFILES.find((p) => p.id === profileId);
+      if (profile) updateSetting("custom_words", [...profile.words]);
     };
 
     const handleRemoveWord = (wordToRemove: string) => {
@@ -88,6 +104,25 @@ export const CustomWords: React.FC<CustomWordsProps> = React.memo(
               {t("settings.advanced.customWords.add")}
             </Button>
           </div>
+        </SettingContainer>
+        <SettingContainer
+          title={t("settings.advanced.customWords.profile.title")}
+          description={t("settings.advanced.customWords.profile.description")}
+          descriptionMode={descriptionMode}
+          grouped={grouped}
+        >
+          <Dropdown
+            options={NEURORX_PROFILES.map((profile) => ({
+              value: profile.id,
+              label: t(
+                `settings.advanced.customWords.profile.options.${profile.id}`,
+              ),
+            }))}
+            selectedValue={activeProfile}
+            onSelect={handleSelectProfile}
+            placeholder={t("settings.advanced.customWords.profile.placeholder")}
+            disabled={isUpdating("custom_words")}
+          />
         </SettingContainer>
         {customWords.length > 0 && (
           <div

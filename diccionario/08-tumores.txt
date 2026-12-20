@@ -1,0 +1,148 @@
+# Tumores del SNC (OMS 2021, CNS5) y lesiones ocupantes de espacio
+lesión ocupante de espacio
+LOE
+masa intraaxial
+masa extraaxial
+efecto de masa
+desviación de la línea media
+herniación subfalcina
+herniación transtentorial
+herniación uncal
+herniación amigdalar
+herniación transtentorial ascendente
+hidrocefalia obstructiva
+realce en anillo
+realce periférico
+realce nodular
+realce homogéneo
+realce heterogéneo
+necrosis central
+infiltración
+edema peritumoral
+pseudoprogresión
+radionecrosis
+respuesta pseudoprogresiva
+pseudorrespuesta
+criterios RANO
+RANO 2.0
+glioma
+glioma difuso
+glioma de bajo grado
+glioma de alto grado
+astrocitoma
+astrocitoma IDH mutado
+IDH mutado
+IDH nativo
+IDH wild-type
+glioblastoma
+glioblastoma IDH nativo
+oligodendroglioma
+oligodendroglioma IDH mutado con codeleción 1p/19q
+codeleción 1p/19q
+signo de desajuste T2-FLAIR
+T2-FLAIR mismatch
+MGMT metilado
+ATRX
+TERT
+EGFR
+H3 K27M
+glioma difuso de línea media H3 K27 alterado
+glioma difuso hemisférico H3 G34 mutado
+glioma de alto grado de tipo pediátrico
+gliomatosis cerebri
+astrocitoma pilocítico
+astrocitoma subependimario de células gigantes
+xantoastrocitoma pleomórfico
+ganglioglioma
+gangliocitoma
+DNET
+tumor neuroepitelial disembrioplásico
+tumor glioneuronal formador de rosetas
+neurocitoma central
+neurocitoma
+ependimoma
+ependimoma supratentorial ZFTA
+ependimoma de fosa posterior
+subependimoma
+ependimoma mixopapilar
+meduloblastoma
+meduloblastoma WNT
+meduloblastoma SHH
+tumor teratoide rabdoide atípico
+ATRT
+tumor embrionario
+pineoblastoma
+pineocitoma
+tumor papilar de la región pineal
+germinoma
+tumor de células germinales
+teratoma
+craneofaringioma
+craneofaringioma adamantinomatoso
+craneofaringioma papilar
+adenoma hipofisario
+tumor neuroendocrino hipofisario
+PitNET
+microadenoma
+macroadenoma
+apoplejía hipofisaria
+invasión del seno cavernoso
+clasificación de Knosp
+quiste de la bolsa de Rathke
+hipofisitis
+hipofisitis linfocítica
+meningioma
+meningioma atípico
+meningioma anaplásico
+meningioma de la convexidad
+meningioma parasagital
+meningioma del ala esfenoidal
+meningioma del surco olfatorio
+meningioma del tubérculo selar
+meningioma petroclival
+meningioma de la vaina del nervio óptico
+cola dural
+signo de la cola dural
+hiperostosis
+tumor fibroso solitario
+hemangiopericitoma
+schwannoma
+schwannoma vestibular
+neurinoma del acústico
+schwannoma del trigémino
+schwannoma del facial
+neurofibroma
+neurofibroma plexiforme
+tumor maligno de la vaina del nervio periférico
+hemangioblastoma
+quiste con nódulo mural
+linfoma primario del SNC
+linfoma
+linfoma difuso de células B grandes
+metástasis
+metástasis cerebrales
+metástasis leptomeníngeas
+carcinomatosis leptomeníngea
+metástasis durales
+metástasis óseas
+lesión hemorrágica
+cordoma
+condrosarcoma
+plasmocitoma
+mieloma
+tumor del plexo coroideo
+papiloma del plexo coroideo
+carcinoma del plexo coroideo
+quiste coloide
+quiste epidermoide
+quiste dermoide
+quiste aracnoideo
+quiste neuroglial
+quiste pineal
+lipoma
+hamartoma hipotalámico
+tumor de Lhermitte-Duclos
+gangliocitoma displásico del cerebelo
+histiocitosis de células de Langerhans
+enfermedad de Erdheim-Chester
+enfermedad de Rosai-Dorfman

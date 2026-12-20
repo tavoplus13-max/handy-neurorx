@@ -1,0 +1,37 @@
+# Perfil: cerebro general (RM y TC)
+FLAIR
+SWI
+DWI
+ADC
+T2*
+MPRAGE
+gadolinio
+leucoaraiosis
+Fazekas
+microangiopatía
+gliosis
+encefalomalacia
+espacios de Virchow-Robin
+yuxtacortical
+periventricular
+infratentorial
+centro semioval
+corona radiata
+esplenio
+hipocampo
+uncus
+cisura de Silvio
+acueducto de Silvio
+agujero de Monro
+cisterna magna
+amígdalas cerebelosas
+Chiari
+cavum septum pellucidum
+cavum vergae
+silla turca
+neurohipófisis
+microhemorragias
+siderosis superficial
+anomalía venosa del desarrollo
+cavernoma
+índice de Evans

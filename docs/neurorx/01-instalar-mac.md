@@ -2,7 +2,8 @@
 
 ## 1. Saber qué Mac tienes
 
-Menú  > **Acerca de esta Mac**.
+Menú > **Acerca de esta Mac**.
+
 - Si dice **Chip Apple M1, M2, M3 o M4**, descarga `handy-neurorx-aarch64-apple-darwin`.
 - Si dice **Procesador Intel**, descarga `handy-neurorx-x86_64-apple-darwin`.
 

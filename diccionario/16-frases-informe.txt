@@ -1,0 +1,87 @@
+# Frases y expresiones habituales del informe
+técnica
+hallazgos
+conclusión
+impresión diagnóstica
+comparación con estudio previo
+sin estudios previos para comparar
+estudio comparativo
+en relación con
+compatible con
+sugestivo de
+sin evidencia de
+no se identifican
+no se observan
+se identifica
+se observa
+se aprecia
+a considerar
+diagnóstico diferencial
+en primer lugar
+como primera posibilidad
+menos probable
+no se puede descartar
+se sugiere correlación clínica
+se sugiere control evolutivo
+se sugiere completar estudio
+de aspecto inespecífico
+hallazgo incidental
+sin cambios significativos
+estable respecto al estudio previo
+en progresión
+en regresión
+de nueva aparición
+de forma bilateral y simétrica
+de predominio derecho
+de predominio izquierdo
+de predominio periventricular
+de predominio supratentorial
+de distribución difusa
+de márgenes bien definidos
+de márgenes mal definidos
+de bordes lobulados
+de contornos irregulares
+señal heterogénea
+señal homogénea
+hiperintensa en T2
+hipointensa en T1
+isointensa
+hiperdensa
+hipodensa
+isodensa
+con realce tras la administración de contraste
+sin realce tras la administración de contraste
+realce tras gadolinio
+sin restricción a la difusión
+con restricción a la difusión
+línea media centrada
+sistema ventricular de tamaño y morfología normales
+surcos y cisuras de amplitud normal
+diferenciación sustancia gris-blanca conservada
+no hay colecciones extraaxiales
+no hay efecto de masa
+cuerpo calloso de morfología normal
+fosa posterior sin alteraciones
+estructuras de la línea media sin alteraciones
+unión craneocervical sin alteraciones
+vacío de flujo conservado
+vacíos de flujo vasculares conservados
+senos paranasales neumatizados
+celdillas mastoideas neumatizadas
+órbitas sin alteraciones
+cambios posquirúrgicos
+lecho quirúrgico
+cavidad de resección
+craneotomía
+craniectomía
+craneoplastia
+milímetros
+centímetros
+diámetro anteroposterior
+diámetro transverso
+diámetro craneocaudal
+volumen estimado
+a la altura de
+nivel C5-C6
+nivel L4-L5
+nivel L5-S1

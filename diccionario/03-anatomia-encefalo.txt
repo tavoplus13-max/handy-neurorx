@@ -1,0 +1,198 @@
+# Anatomía del encéfalo
+hemisferio cerebral
+lóbulo frontal
+lóbulo parietal
+lóbulo temporal
+lóbulo occipital
+ínsula
+corteza insular
+opérculo frontal
+opérculo parietal
+opérculo temporal
+lóbulo límbico
+giro cingulado
+circunvolución del cíngulo
+giro precentral
+giro poscentral
+surco central
+cisura de Rolando
+cisura de Silvio
+cisura calcarina
+cisura parietooccipital
+giro recto
+giro orbitario
+giro frontal superior
+giro frontal medio
+giro frontal inferior
+pars opercularis
+pars triangularis
+área de Broca
+área de Wernicke
+giro temporal superior
+giro temporal medio
+giro temporal inferior
+giro de Heschl
+giro fusiforme
+giro parahipocampal
+lóbulo paracentral
+precuña
+cuña
+giro lingual
+giro supramarginal
+giro angular
+lóbulo parietal superior
+lóbulo parietal inferior
+polo temporal
+polo frontal
+polo occipital
+hipocampo
+cabeza del hipocampo
+cuerpo del hipocampo
+cola del hipocampo
+cuerno de Amón
+CA1
+giro dentado
+subículo
+corteza entorrinal
+corteza perirrinal
+amígdala
+uncus
+fórnix
+fimbria
+cuerpos mamilares
+tracto mamilotalámico
+septum pellucidum
+cavum septum pellucidum
+cavum vergae
+cavum veli interpositi
+cuerpo calloso
+rodilla del cuerpo calloso
+esplenio del cuerpo calloso
+tronco del cuerpo calloso
+rostrum
+comisura anterior
+comisura posterior
+comisura habenular
+sustancia blanca
+sustancia gris
+centro semioval
+corona radiata
+cápsula interna
+brazo anterior de la cápsula interna
+rodilla de la cápsula interna
+brazo posterior de la cápsula interna
+cápsula externa
+cápsula extrema
+claustro
+fibras en U
+fibras subcorticales
+fascículo arqueado
+fascículo longitudinal superior
+fascículo longitudinal inferior
+fascículo uncinado
+fascículo frontooccipital inferior
+tracto corticoespinal
+tracto corticobulbar
+radiaciones ópticas
+asa de Meyer
+ganglios basales
+núcleo caudado
+cabeza del caudado
+putamen
+globo pálido
+núcleo lenticular
+núcleo accumbens
+tálamo
+pulvinar
+núcleo dorsomedial del tálamo
+hipotálamo
+quiasma óptico
+tracto óptico
+cuerpo geniculado lateral
+cuerpo geniculado medial
+infundíbulo
+tallo hipofisario
+hipófisis
+adenohipófisis
+neurohipófisis
+neurohipófisis ectópica
+silla turca
+diafragma selar
+glándula pineal
+epífisis
+habénula
+núcleo subtalámico
+sustancia negra
+pars compacta
+pars reticulata
+nigrosoma 1
+núcleo rojo
+mesencéfalo
+tegmento mesencefálico
+tectum
+lámina cuadrigémina
+colículos superiores
+colículos inferiores
+pedúnculos cerebrales
+puente
+protuberancia
+bulbo raquídeo
+médula oblongada
+olivas bulbares
+núcleo olivar inferior
+pirámides bulbares
+fascículo longitudinal medial
+lemnisco medial
+cerebelo
+vermis cerebeloso
+hemisferios cerebelosos
+amígdalas cerebelosas
+tonsilas cerebelosas
+flóculo
+nódulo
+núcleo dentado
+pedúnculo cerebeloso superior
+pedúnculo cerebeloso medio
+pedúnculo cerebeloso inferior
+tronco encefálico
+sistema ventricular
+ventrículos laterales
+asta frontal
+asta temporal
+asta occipital
+atrio ventricular
+trígono ventricular
+tercer ventrículo
+cuarto ventrículo
+acueducto de Silvio
+agujero de Monro
+agujero de Luschka
+agujero de Magendie
+plexo coroideo
+glomus coroideo
+receso óptico
+receso infundibular
+receso suprapineal
+espacios subaracnoideos
+cisternas basales
+cisterna supraselar
+cisterna prepontina
+cisterna ambiens
+cisterna cuadrigeminal
+cisterna magna
+cisterna del ángulo pontocerebeloso
+cisterna interpeduncular
+cisterna silviana
+espacios perivasculares
+espacios de Virchow-Robin
+meninges
+duramadre
+aracnoides
+piamadre
+hoz del cerebro
+tienda del cerebelo
+seno cavernoso
+cavum de Meckel
+cavum trigeminal
+granulaciones aracnoideas
+granulaciones de Pacchioni

@@ -1,0 +1,129 @@
+# Clasificaciones, escalas y criterios
+escala de Fazekas
+Fazekas 1
+Fazekas 2
+Fazekas 3
+escala de Scheltens
+MTA
+atrofia temporal medial
+escala de Koedam
+atrofia parietal posterior
+escala GCA
+atrofia cortical global
+escala de Pasquier
+ASPECTS
+ASPECTS de 10
+pc-ASPECTS
+ASPECTS de circulación posterior
+escala de colaterales de Tan
+escala de Miteff
+escala de Maas
+NIHSS
+escala de Rankin modificada
+TICI 2b
+TICI 3
+escala de Fisher
+Fisher modificada
+escala de Hunt y Hess
+escala WFNS
+escala de Spetzler-Martin
+Spetzler-Ponce
+clasificación de Borden
+clasificación de Cognard
+clasificación de Zabramski
+escala de Glasgow
+clasificación de Marshall
+escala de Rotterdam
+volumen ABC/2
+puntuación ICH
+criterios de Boston 2.0
+criterios STRIVE
+STRIVE-2
+escala de Hachinski
+clasificación de Barkhof
+criterios MAGNIMS
+criterios de McDonald 2017
+puntuación de Evans
+índice de Evans mayor de 0,3
+iNPH Radscale
+clasificación OMS 2021
+CNS5
+grado OMS 1
+grado OMS 2
+grado OMS 3
+grado OMS 4
+criterios RANO
+criterios RANO-BM
+criterios iRANO
+criterios VASARI
+clasificación de Knosp
+clasificación de Hardy
+clasificación de Koos
+clasificación de Samii
+clasificación de Fisch
+clasificación de Glasscock-Jackson
+clasificación de Shamblin
+clasificación de Kadish
+clasificación de Hyams
+clasificación de Krouse
+clasificación de Lund-Mackay
+puntuación de Lund-Mackay
+clasificación de Keros
+clasificación de Sennaroglu
+clasificación de Jackler
+clasificación de Wilkes
+clasificación TNM
+TNM octava edición
+T1 N0 M0
+cT
+cN
+estadio
+ACR TI-RADS
+TR1
+TR2
+TR3
+TR4
+TR5
+clasificación de Bethesda
+clasificación de Papile
+escala de Barkovich
+clasificación de Pfirrmann
+Pfirrmann grado 3
+clasificación de Modic
+clasificación de Michigan State
+MSU
+clasificación de Meyerding
+Meyerding grado I
+Meyerding grado II
+clasificación de Lee
+estenosis foraminal de Lee
+clasificación de Schizas
+clasificación de Kang
+clasificación de Weishaupt
+clasificación de Genant
+clasificación de Denis
+clasificación AO Spine
+TLICS
+SLIC
+SINS
+puntuación SINS
+clasificación de Bilsky
+escala de Frankel
+escala ASIA
+clasificación de Anderson y D'Alonzo
+clasificación de Levine-Edwards
+clasificación de Tarlov
+clasificación de Le Fort
+clasificación de Kanno
+CO-RADS
+Lung-RADS
+BI-RADS
+O-RADS
+LI-RADS
+PI-RADS
+NI-RADS
+NI-RADS 1
+NI-RADS 2
+NI-RADS 3
+NI-RADS 4
+CAD-RADS

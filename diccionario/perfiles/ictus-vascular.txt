@@ -1,0 +1,39 @@
+# Perfil: ictus y vascular (TC, angioTC, perfusión, RM)
+ASPECTS
+pc-ASPECTS
+angioTC
+TC perfusión
+CBF
+CBV
+Tmax
+penumbra
+mismatch
+RAPID
+oclusión de gran vaso
+oclusión en tándem
+trombectomía
+TICI
+colaterales leptomeníngeas
+segmento M1
+segmento M2
+segmento A1
+segmento P1
+arteria de Percheron
+lenticuloestriadas
+PICA
+AICA
+polígono de Willis
+fetal posterior
+transformación hemorrágica
+disección
+NASCET
+dolicoectasia
+moyamoya
+comunicante anterior
+comunicante posterior
+fístula dural
+Spetzler-Martin
+Cognard
+delta vacío
+trombosis venosa cerebral
+seno sigmoide

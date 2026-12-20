@@ -1,0 +1,98 @@
+# Anatomía vascular intra y extracraneal
+arco aórtico
+tronco braquiocefálico
+arteria carótida común
+bifurcación carotídea
+bulbo carotídeo
+arteria carótida interna
+arteria carótida externa
+segmento cervical
+segmento petroso
+segmento lacerum
+segmento cavernoso
+sifón carotídeo
+segmento clinoideo
+segmento oftálmico
+segmento comunicante
+carótida supraclinoidea
+arteria oftálmica
+arteria comunicante posterior
+arteria coroidea anterior
+arteria cerebral anterior
+segmento A1
+segmento A2
+segmento A3
+arteria comunicante anterior
+arteria pericallosa
+arteria callosomarginal
+arteria recurrente de Heubner
+arteria cerebral media
+segmento M1
+segmento M2
+segmento M3
+segmento M4
+bifurcación de la cerebral media
+trifurcación
+arterias lenticuloestriadas
+arteria cerebral posterior
+segmento P1
+segmento P2
+segmento P3
+arteria calcarina
+arterias talamoperforantes
+arteria de Percheron
+arteria vertebral
+segmento V1
+segmento V2
+segmento V3
+segmento V4
+arteria vertebral dominante
+arteria vertebral hipoplásica
+arteria cerebelosa posteroinferior
+PICA
+arteria cerebelosa anteroinferior
+AICA
+arteria cerebelosa superior
+arteria basilar
+punta de la basilar
+tope de la basilar
+polígono de Willis
+fetal posterior
+arteria trigeminal persistente
+arteria hipoglosa persistente
+arteria proatlantal
+arteria temporal superficial
+arteria maxilar interna
+arteria meníngea media
+arteria occipital
+arteria facial
+arteria lingual
+arteria tiroidea superior
+arteria faríngea ascendente
+arteria subclavia
+senos venosos durales
+seno sagital superior
+seno sagital inferior
+seno recto
+seno transverso
+seno sigmoide
+seno occipital
+tórcula
+prensa de Herófilo
+vena de Galeno
+venas cerebrales internas
+vena basal de Rosenthal
+vena de Labbé
+vena de Trolard
+venas corticales
+venas medulares
+vena yugular interna
+bulbo yugular
+vena yugular externa
+plexo pterigoideo
+vena oftálmica superior
+seno petroso superior
+seno petroso inferior
+plexo venoso basilar
+plexo venoso vertebral
+vena emisaria

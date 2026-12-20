@@ -9,7 +9,7 @@ Handy es un programa de dictado de código abierto (licencia MIT, autor original
 - Se llama **Handy NeuroRX** y tiene icono propio (micrófono con la etiqueta NeuroRX).
 - Se instala aparte: puede convivir con Handy original sin mezclar la configuración.
 - Viene en español por defecto.
-- Trae precargada una lista de unos 50 términos de neurorradiología y columna en "Palabras personalizadas" (FLAIR, DWI, Fazekas, leucoaraiosis, siderosis superficial, Modic, etc.). La puedes editar.
+- Trae un [diccionario](../../diccionario/LEEME.md) de unos 2.400 términos de neurorradiología, cabeza y cuello y medicina general, y 9 perfiles por tipo de estudio que se cargan con un clic en **Avanzado > Perfil de estudio**. Viene cargado el perfil de cerebro.
 - Las actualizaciones automáticas de Handy están apagadas. Si estuvieran activas, reemplazarían esta versión por Handy normal.
 
 ## Guías

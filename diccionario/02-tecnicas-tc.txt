@@ -1,0 +1,82 @@
+# Técnicas de tomografía computarizada
+tomografía computarizada
+TC simple
+TC sin contraste
+TC contrastada
+TC multidetector
+TC multicorte
+TC helicoidal
+TC de energía dual
+TC espectral
+TC de conteo de fotones
+imagen monoenergética virtual
+mapa de yodo
+imagen sin contraste virtual
+material de descomposición
+angiotomografía
+angio-TC
+angioTC de troncos supraaórticos
+angioTC de polígono de Willis
+angioTC multifase
+fase arterial
+fase venosa
+fase tardía
+venografía por TC
+venoTC
+TC perfusión
+perfusión por TC
+CBF
+CBV
+MTT
+Tmax
+TTP
+tiempo al pico
+núcleo del infarto
+core
+penumbra
+mismatch
+desacople perfusión-difusión
+RAPID
+volumen de núcleo
+volumen de hipoperfusión
+cociente de mismatch
+mielo-TC
+mielografía por TC
+cisternografía por TC
+TC de haz cónico
+cone beam
+CBCT
+unidades Hounsfield
+UH
+ventana de cerebro
+ventana de ictus
+ventana ósea
+ventana de partes blandas
+algoritmo de hueso
+filtro de hueso
+reconstrucción multiplanar
+MPR
+MIP
+proyección de máxima intensidad
+MinIP
+proyección de mínima intensidad
+reconstrucción volumétrica
+volume rendering
+3D
+cortes axiales
+cortes coronales
+cortes sagitales
+cortes finos
+plano orbitomeatal
+plano de Frankfort
+artefacto de endurecimiento del haz
+artefacto de rayas
+artefacto metálico
+reducción de artefacto metálico
+MAR
+medio de contraste yodado
+contraste iodado
+extravasación
+dosis de radiación
+CTDI
+DLP

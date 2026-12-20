@@ -1,0 +1,154 @@
+# Anatomía de cabeza y cuello
+senos paranasales
+seno maxilar
+seno frontal
+seno esfenoidal
+celdillas etmoidales
+etmoides anterior
+etmoides posterior
+complejo osteomeatal
+unidad osteomeatal
+infundíbulo etmoidal
+apófisis unciforme
+bulla etmoidal
+hiato semilunar
+receso frontal
+receso esfenoetmoidal
+celdilla de Haller
+celdilla de Onodi
+celdilla de agger nasi
+concha bullosa
+cornete inferior
+cornete medio
+cornete superior
+meato medio
+tabique nasal
+septum nasal
+cavidad nasal
+coana
+nasofaringe
+rinofaringe
+fosita de Rosenmüller
+receso faríngeo lateral
+torus tubario
+trompa de Eustaquio
+adenoides
+orofaringe
+amígdalas palatinas
+base de la lengua
+vallécula
+paladar blando
+úvula
+hipofaringe
+seno piriforme
+región poscricoidea
+pared faríngea posterior
+cavidad oral
+lengua oral
+suelo de la boca
+músculo milohioideo
+músculo geniogloso
+músculo hiogloso
+trígono retromolar
+mucosa yugal
+encía
+laringe
+supraglotis
+glotis
+subglotis
+epiglotis
+pliegue aritenoepiglótico
+cuerdas vocales verdaderas
+cuerdas vocales falsas
+bandas ventriculares
+ventrículo laríngeo
+comisura anterior
+comisura posterior
+espacio preepiglótico
+espacio paraglótico
+cartílago tiroides
+cartílago cricoides
+cartílagos aritenoides
+membrana cricotiroidea
+hueso hioides
+tráquea
+esófago cervical
+glándula tiroides
+lóbulo tiroideo derecho
+lóbulo tiroideo izquierdo
+istmo tiroideo
+lóbulo piramidal
+glándulas paratiroides
+glándula parótida
+lóbulo superficial de la parótida
+lóbulo profundo de la parótida
+conducto de Stensen
+glándula submandibular
+conducto de Wharton
+glándula sublingual
+glándulas salivales menores
+espacio parafaríngeo
+espacio preestiloideo
+espacio poststiloideo
+espacio carotídeo
+espacio parotídeo
+espacio masticador
+espacio mucoso faríngeo
+espacio retrofaríngeo
+espacio de peligro
+espacio prevertebral
+espacio perivertebral
+espacio paravertebral
+espacio visceral
+espacio cervical posterior
+espacio submandibular
+espacio sublingual
+espacio bucal
+fascia cervical superficial
+fascia cervical profunda
+músculo esternocleidomastoideo
+músculos pterigoideos
+músculo pterigoideo medial
+músculo pterigoideo lateral
+músculo masetero
+músculo temporal
+músculo digástrico
+músculos escalenos
+músculo trapecio
+músculo platisma
+articulación temporomandibular
+ATM
+disco articular
+cóndilo mandibular
+cavidad glenoidea
+eminencia articular
+mandíbula
+rama mandibular
+cuerpo mandibular
+sínfisis mandibular
+maxilar superior
+apófisis estiloides
+apófisis mastoides
+cadenas ganglionares
+nivel ganglionar I
+nivel IA
+nivel IB
+nivel II
+nivel IIA
+nivel IIB
+nivel III
+nivel IV
+nivel V
+nivel VA
+nivel VB
+nivel VI
+nivel VII
+ganglios retrofaríngeos
+ganglios de Rouvière
+ganglios intraparotídeos
+ganglios supraclaviculares
+ganglio de Virchow
+ganglio yugulodigástrico
+hilio graso
+plexo braquial
+cúpula pleural

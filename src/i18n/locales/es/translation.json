@@ -590,7 +590,23 @@
         "placeholder": "Agregar una palabra",
         "add": "Agregar",
         "remove": "Eliminar {{word}}",
-        "duplicate": "\"{{word}}\" ya existe"
+        "duplicate": "\"{{word}}\" ya existe",
+        "profile": {
+          "title": "Perfil de estudio",
+          "description": "Carga un grupo de términos de neurorradiología según el tipo de estudio. Reemplaza la lista actual.",
+          "placeholder": "Elige un perfil",
+          "options": {
+            "cerebro": "Cerebro",
+            "ictus-vascular": "Ictus y vascular",
+            "tumores": "Tumores",
+            "desmielinizante-infeccion": "Desmielinizante e infección",
+            "demencia-epilepsia": "Demencia y epilepsia",
+            "cabeza-cuello": "Cabeza y cuello",
+            "oido-temporal": "Oído y hueso temporal",
+            "orbita-senos-base": "Órbita, senos y base de cráneo",
+            "columna": "Columna"
+          }
+        }
       },
       "voiceActivityDetection": {
         "title": "Detección de actividad de voz",
