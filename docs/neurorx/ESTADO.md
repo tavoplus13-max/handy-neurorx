@@ -1,0 +1,26 @@
+# Estado del proyecto Handy NeuroRX
+
+Notas para retomar el trabajo en una sesión nueva de Claude Code.
+
+## Quién y para qué
+
+- Usuario: neurorradiólogo (neuro, cabeza y cuello, TC y RM, incluidas secuencias especiales). Quiere reemplazar a Dragon por Handy NeuroRX en su MacBook Pro M1 y en un PC con Windows.
+- No es programador: explicar en español sencillo, paso a paso.
+- Usa sus propias plantillas en el sistema donde trabaja; Handy solo tiene que escribir bien donde está el cursor.
+
+## Hecho
+
+- Fork de Handy (cjpais/Handy, MIT). Remoto `upstream` = Handy original, para traer actualizaciones.
+- Nombre "Handy NeuroRX", identificador `com.neurorx.handy`, ejecutable `handy`, icono en `branding/`.
+- Español por defecto; actualizador de Handy apagado por defecto (si no, instalaría Handy encima).
+- Diccionario de ~2.400 términos en `diccionario/` y 9 perfiles de menos de 200 tokens de Whisper en `diccionario/perfiles/`. Selector "Perfil de estudio" en Avanzado (`src/components/settings/CustomWords.tsx`, `src/lib/neurorxProfiles.ts` generado con `scripts/neurorx-perfiles.py`).
+- Workflow manual `.github/workflows/neurorx-instaladores.yml`: instaladores sin firmar para Mac (Apple e Intel) y Windows. `build.yml` ajustado para no exportar variables de firma de Apple vacías.
+- Guías en `docs/neurorx/`.
+
+## Pendiente
+
+- Probar en Mac M1 y en Windows (instalación, permisos, precisión con los perfiles).
+- Comprobar el modo de transcripción en tiempo real (streaming) de Handy y si escribe directo en el campo de texto.
+- Comandos de voz "pausar micrófono" / "activar micrófono", botón grande de micrófono.
+- Icono de bandeja/barra de menú con el diseño NeuroRX.
+- Corrección posterior con el diccionario completo.
