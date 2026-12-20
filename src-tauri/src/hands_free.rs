@@ -204,11 +204,11 @@ fn worker(app: AppHandle, tm: Arc<TranscriptionManager>, rx: mpsc::Receiver<Vec<
             break;
         }
         // Very short blips (a cough, a click) are not worth a model run.
-        if samples.len() < crate::audio_toolkit::constants::WHISPER_SAMPLE_RATE / 4 {
+        if samples.len() < crate::audio_toolkit::constants::WHISPER_SAMPLE_RATE as usize / 4 {
             continue;
         }
         // Whisper does better with at least a second of audio.
-        let min = crate::audio_toolkit::constants::WHISPER_SAMPLE_RATE * 5 / 4;
+        let min = crate::audio_toolkit::constants::WHISPER_SAMPLE_RATE as usize * 5 / 4;
         if samples.len() < min {
             samples.resize(min, 0.0);
         }
