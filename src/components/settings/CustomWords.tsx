@@ -74,6 +74,7 @@ export const CustomWords: React.FC<CustomWordsProps> = React.memo(
 
     return (
       <>
+        <span id="neurorx-custom-words" />
         <SettingContainer
           title={t("settings.advanced.customWords.title")}
           description={t("settings.advanced.customWords.description")}
@@ -82,6 +83,7 @@ export const CustomWords: React.FC<CustomWordsProps> = React.memo(
         >
           <div className="flex items-center gap-2">
             <Input
+              id="neurorx-custom-words-input"
               type="text"
               className="max-w-40"
               value={newWord}

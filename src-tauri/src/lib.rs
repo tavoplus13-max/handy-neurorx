@@ -317,6 +317,11 @@ fn initialize_core_logic(app_handle: &AppHandle) {
             "settings" => {
                 show_main_window(app);
             }
+            "vocabulary" => {
+                // Handy NeuroRX: open the settings on the custom words.
+                show_main_window(app);
+                let _ = app.emit("neurorx-open-vocabulary", ());
+            }
             "secure_input_warning" => {
                 // Full explanation lives in the settings-window banner
                 show_main_window(app);

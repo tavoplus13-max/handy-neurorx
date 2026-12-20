@@ -699,6 +699,9 @@ fn build_menu(app: &AppHandle, inputs: &MenuInputs) -> tauri::Result<(Menu<tauri
         None::<&str>,
     )?;
     let quit_i = MenuItem::with_id(app, "quit", &strings.quit, true, quit_accelerator)?;
+    // Handy NeuroRX: straight to the custom words, to add a missed term.
+    let vocabulary_i =
+        MenuItem::with_id(app, "vocabulary", &strings.vocabulary, true, None::<&str>)?;
     let separator = || PredefinedMenuItem::separator(app);
 
     let menu = if inputs.busy {
@@ -712,6 +715,7 @@ fn build_menu(app: &AppHandle, inputs: &MenuInputs) -> tauri::Result<(Menu<tauri
                 &separator()?,
                 &copy_last_transcript_i,
                 &separator()?,
+                &vocabulary_i,
                 &settings_i,
                 &check_updates_i,
                 &separator()?,
@@ -754,6 +758,7 @@ fn build_menu(app: &AppHandle, inputs: &MenuInputs) -> tauri::Result<(Menu<tauri
                 &model_submenu,
                 &unload_model_i,
                 &separator()?,
+                &vocabulary_i,
                 &settings_i,
                 &check_updates_i,
                 &separator()?,

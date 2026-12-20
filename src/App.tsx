@@ -1,3 +1,4 @@
+import { listen } from "@tauri-apps/api/event";
 import {
   useCallback,
   useEffect,
@@ -85,6 +86,22 @@ function App() {
   const [currentSection, setCurrentSection] =
     useState<SidebarSection>("general");
   const showHistory = useCallback(() => setCurrentSection("history"), []);
+
+  // Handy NeuroRX: the menu-bar "Vocabulary..." item opens the custom words.
+  useEffect(() => {
+    const pending = listen("neurorx-open-vocabulary", () => {
+      setCurrentSection("advanced");
+      window.setTimeout(() => {
+        document
+          .getElementById("neurorx-custom-words")
+          ?.scrollIntoView({ behavior: "smooth", block: "start" });
+        document.getElementById("neurorx-custom-words-input")?.focus();
+      }, 300);
+    });
+    return () => {
+      pending.then((unlisten) => unlisten());
+    };
+  }, []);
   const { settings, updateSetting } = useSettings();
   const direction = getLanguageDirection(i18n.language);
   const refreshAudioDevices = useSettingsStore(
